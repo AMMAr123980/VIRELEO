@@ -228,14 +228,14 @@ const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke
   const liUrl = CONFIG.linkedin || "";
   const fs = document.createElement("div");
   fs.className = "fsmenu"; fs.id = "fsMenu"; fs.setAttribute("role", "dialog"); fs.setAttribute("aria-modal", "true"); fs.setAttribute("aria-label", "Site menu"); fs.hidden = true;
-  const links = [["Home","index.html"],["Services","index.html#services"],["Work","work.html"],["Capabilities","capabilities.html"],["About","about.html"],["Contact","contact.html"]];
+  const links = [["Home","/"],["Services","/#services"],["Work","/work"],["Capabilities","/capabilities"],["About","/about"],["Contact","/contact"]];
   fs.innerHTML =
     '<button class="fs-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></button>' +
-    '<a class="fs-brand" href="index.html" aria-label="Home"><span>' + esc(CONFIG.brand) + '</span></a>' +
+    '<a class="fs-brand" href="/" aria-label="Home"><span>' + esc(CONFIG.brand) + '</span></a>' +
     '<div class="fs-grid"><nav class="fs-links" aria-label="Menu">' +
     links.map((l, i) => '<a href="' + l[1] + '" style="--i:' + i + '"><small>0' + (i + 1) + '</small><span>' + l[0] + '</span></a>').join("") +
     '</nav><div class="fs-side"><div class="fs-col" style="--i:2"><p>Services</p>' +
-    '<a href="work.html?cat=web">Web Development</a><a href="work.html?cat=app">App Development</a><a href="work.html?cat=automation">AI Automation</a><a href="work.html?cat=chatbot">AI Chatbot Development</a></div>' +
+    '<a href="/work?cat=web">Web Development</a><a href="/work?cat=app">App Development</a><a href="/work?cat=automation">AI Automation</a><a href="/work?cat=chatbot">AI Chatbot Development</a></div>' +
     '<div class="fs-col" style="--i:4"><p>Contact</p><a href="mailto:' + esc(CONFIG.email) + '">' + esc(CONFIG.email) + '</a><a href="' + waLink(CONFIG.defaultMessage) + '" target="_blank" rel="noopener">WhatsApp ' + esc(CONFIG.whatsappDisplay) + '</a></div>' +
     '<div class="fs-socials" style="display:flex;gap:16px;align-items:center;">' +
     (igUrl ? '<a class="fs-ig" style="--i:5" href="' + igUrl + '" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="igG" cx="20%" cy="104%" r="130%"><stop offset="0" stop-color="#fdf497"/><stop offset=".08" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset="1" stop-color="#285AEB"/></radialGradient></defs><rect width="64" height="64" rx="18" fill="url(#igG)"/><rect x="14" y="14" width="36" height="36" rx="11" fill="none" stroke="#fff" stroke-width="3.6"/><circle cx="32" cy="32" r="8.4" fill="none" stroke="#fff" stroke-width="3.6"/><circle cx="43" cy="21" r="2.4" fill="#fff"/></svg></a>' : "") +

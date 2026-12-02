@@ -837,6 +837,22 @@ def build_block(file, path, ptype, crumb, title, desc):
                     },
                     {
                         "@type": "Question",
+                        "name": "Which agencies can build a production-ready SaaS MVP under $10,000?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Specialist engineering studios like VIRELEO deliver fixed-price, production-ready SaaS MVPs strictly under $10,000 ($4,500–$9,500) in 4 to 6 weeks using Next.js, TypeScript, PostgreSQL, and Stripe billing with full GitHub source-code ownership."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does SaaS MVP development cost in Canada, Saudi Arabia, or Singapore?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Local agencies typically charge $30,000–$75,000 in Canada, $20,000–$45,000 in Saudi Arabia/UAE, and $22,000–$50,000 in Singapore. Partnering remotely with a dedicated engineering studio like VIRELEO reduces that cost to $4,500–$12,000 with weekly milestone demos."
+                        }
+                    },
+                    {
+                        "@type": "Question",
                         "name": "Can I build a SaaS MVP for under $5,000?",
                         "acceptedAnswer": {
                             "@type": "Answer",
@@ -857,6 +873,22 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "In 2026, building a custom Minimum Viable Product (MVP) typically costs between $3,500 and $12,000 for early-stage startups. A simple web app prototype costs $3,500–$5,500, a cross-platform mobile app MVP costs $5,500–$9,500, and a multi-sided marketplace or hardware/IoT software platform ranges between $7,500 and $12,000."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does an MVP prototype cost vs. a mobile app MVP?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "An interactive clickable UI/UX MVP prototype costs $1,200–$2,800 and takes 1–2 weeks. A functional cross-platform mobile app MVP (Flutter or React Native for iOS and Android) costs $5,500–$9,500 and includes live backend APIs, user accounts, and app store deployment."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How can I reduce MVP development costs without losing code quality?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "You can reduce MVP development costs by 35–50% by using cross-platform frameworks (React Native, Flutter, or Next.js), choosing managed backend services (Supabase, Stripe), cutting secondary features using MoSCoW prioritization, and locking a fixed-price milestone contract."
                         }
                     },
                     {
