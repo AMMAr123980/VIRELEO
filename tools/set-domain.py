@@ -24,31 +24,31 @@ TODAY = datetime.date.today().isoformat()
 
 PAGES = [  # file, path, schema type, breadcrumb name, priority, changefreq
     ('index.html', '/', 'WebPage', None, '1.0', 'weekly'),
-    ('website-development.html', '/website-development.html', 'WebPage', 'Website Development', '0.9', 'monthly'),
-    ('app-development.html', '/app-development.html', 'WebPage', 'App Development', '0.9', 'monthly'),
-    ('saas-development.html', '/saas-development.html', 'WebPage', 'SaaS Development', '0.9', 'monthly'),
-    ('ai-automation.html', '/ai-automation.html', 'WebPage', 'AI Automation', '0.9', 'monthly'),
-    ('ai-chatbots.html', '/ai-chatbots.html', 'WebPage', 'AI Chatbots', '0.9', 'monthly'),
-    ('work.html', '/work.html', 'CollectionPage', 'Work', '0.8', 'weekly'),
-    ('capabilities.html', '/capabilities.html', 'CollectionPage', 'Capabilities', '0.8', 'monthly'),
-    ('about.html', '/about.html', 'AboutPage', 'About', '0.7', 'monthly'),
-    ('blog.html', '/blog.html', 'CollectionPage', 'Blog', '0.85', 'weekly'),
-    ('blog-cost-to-build-saas-mvp.html', '/blog-cost-to-build-saas-mvp.html', 'BlogPosting', 'SaaS MVP Cost', '0.85', 'monthly'),
-    ('blog-cost-to-build-an-mvp.html', '/blog-cost-to-build-an-mvp.html', 'BlogPosting', 'MVP Development Cost', '0.85', 'monthly'),
-    ('blog-custom-code-vs-wordpress.html', '/blog-custom-code-vs-wordpress.html', 'BlogPosting', 'Custom Code vs WordPress', '0.85', 'monthly'),
-    ('blog-whatsapp-instagram-ai-chatbot-guide.html', '/blog-whatsapp-instagram-ai-chatbot-guide.html', 'BlogPosting', 'WhatsApp & Instagram AI Bots', '0.85', 'monthly'),
-    ('blog-ai-workflow-automation-guide.html', '/blog-ai-workflow-automation-guide.html', 'BlogPosting', 'AI Workflow Automation', '0.85', 'monthly'),
-    ('contact.html', '/contact.html', 'ContactPage', 'Contact', '0.8', 'monthly'),
-    ('thank-you.html', '/thank-you.html', 'WebPage', 'Thank You', '0.3', 'yearly'),
-    ('privacy-policy.html', '/privacy-policy.html', 'WebPage', 'Privacy Policy', '0.5', 'yearly'),
+    ('website-development.html', '/website-development', 'WebPage', 'Website Development', '0.9', 'monthly'),
+    ('app-development.html', '/app-development', 'WebPage', 'App Development', '0.9', 'monthly'),
+    ('saas-development.html', '/saas-development', 'WebPage', 'SaaS Development', '0.9', 'monthly'),
+    ('ai-automation.html', '/ai-automation', 'WebPage', 'AI Automation', '0.9', 'monthly'),
+    ('ai-chatbots.html', '/ai-chatbots', 'WebPage', 'AI Chatbots', '0.9', 'monthly'),
+    ('work.html', '/work', 'CollectionPage', 'Work', '0.8', 'weekly'),
+    ('capabilities.html', '/capabilities', 'CollectionPage', 'Capabilities', '0.8', 'monthly'),
+    ('about.html', '/about', 'AboutPage', 'About', '0.7', 'monthly'),
+    ('blog.html', '/blog', 'CollectionPage', 'Blog', '0.85', 'weekly'),
+    ('blog-cost-to-build-saas-mvp.html', '/blog-cost-to-build-saas-mvp', 'BlogPosting', 'SaaS MVP Cost', '0.85', 'monthly'),
+    ('blog-cost-to-build-an-mvp.html', '/blog-cost-to-build-an-mvp', 'BlogPosting', 'MVP Development Cost', '0.85', 'monthly'),
+    ('blog-custom-code-vs-wordpress.html', '/blog-custom-code-vs-wordpress', 'BlogPosting', 'Custom Code vs WordPress', '0.85', 'monthly'),
+    ('blog-whatsapp-instagram-ai-chatbot-guide.html', '/blog-whatsapp-instagram-ai-chatbot-guide', 'BlogPosting', 'WhatsApp & Instagram AI Bots', '0.85', 'monthly'),
+    ('blog-ai-workflow-automation-guide.html', '/blog-ai-workflow-automation-guide', 'BlogPosting', 'AI Workflow Automation', '0.85', 'monthly'),
+    ('contact.html', '/contact', 'ContactPage', 'Contact', '0.8', 'monthly'),
+    ('thank-you.html', '/thank-you', 'WebPage', 'Thank You', '0.3', 'yearly'),
+    ('privacy-policy.html', '/privacy-policy', 'WebPage', 'Privacy Policy', '0.5', 'yearly'),
 ]
 
 SERVICES = [
-    ('Website development', 'Custom-coded business websites, e-commerce, landing pages and web applications.', f'{SITE}/website-development.html'),
-    ('Mobile app development', 'Mobile and web apps shaped around real workflows, users and outcomes.', f'{SITE}/app-development.html'),
-    ('SaaS and custom software development', 'Scalable multi-tenant SaaS platforms, MVP architecture, and cloud web applications.', f'{SITE}/saas-development.html'),
-    ('AI workflow automation', 'Connected, AI-assisted workflows that remove repetitive business tasks.', f'{SITE}/ai-automation.html'),
-    ('AI chatbots and messaging automation', 'AI chatbots for websites, WhatsApp and Instagram direct messages.', f'{SITE}/ai-chatbots.html'),
+    ('Website development', 'Custom-coded business websites, e-commerce, landing pages and web applications.', f'{SITE}/website-development'),
+    ('Mobile app development', 'Mobile and web apps shaped around real workflows, users and outcomes.', f'{SITE}/app-development'),
+    ('SaaS and custom software development', 'Scalable multi-tenant SaaS platforms, MVP architecture, and cloud web applications.', f'{SITE}/saas-development'),
+    ('AI workflow automation', 'Connected, AI-assisted workflows that remove repetitive business tasks.', f'{SITE}/ai-automation'),
+    ('AI chatbots and messaging automation', 'AI chatbots for websites, WhatsApp and Instagram direct messages.', f'{SITE}/ai-chatbots'),
 ]
 
 js_path = ROOT / 'js' / 'script.js'
@@ -65,7 +65,14 @@ org = {
     "@type": "Organization",
     "@id": org_id,
     "name": "VIRELEO",
-    "alternateName": "VIRELEO Studio",
+    "legalName": "VIRELEO",
+    "alternateName": [
+        "VIRELEO Studio",
+        "VIRELEO Agency",
+        "VIRELEO Digital",
+        "Vireleo",
+        "vireleo.me"
+    ],
     "url": SITE + '/',
     "logo": {
         "@type": "ImageObject",
@@ -104,7 +111,7 @@ org = {
                 "itemOffered": {
                     "@type": "Service",
                     "name": "Website Development",
-                    "url": f"{SITE}/website-development.html",
+                    "url": f"{SITE}/website-development",
                     "provider": {"@id": org_id}
                 }
             },
@@ -113,7 +120,16 @@ org = {
                 "itemOffered": {
                     "@type": "Service",
                     "name": "App Development",
-                    "url": f"{SITE}/app-development.html",
+                    "url": f"{SITE}/app-development",
+                    "provider": {"@id": org_id}
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "SaaS & MVP Development",
+                    "url": f"{SITE}/saas-development",
                     "provider": {"@id": org_id}
                 }
             },
@@ -122,7 +138,7 @@ org = {
                 "itemOffered": {
                     "@type": "Service",
                     "name": "AI Automation",
-                    "url": f"{SITE}/ai-automation.html",
+                    "url": f"{SITE}/ai-automation",
                     "provider": {"@id": org_id}
                 }
             },
@@ -131,7 +147,7 @@ org = {
                 "itemOffered": {
                     "@type": "Service",
                     "name": "AI Chatbot Development",
-                    "url": f"{SITE}/ai-chatbots.html",
+                    "url": f"{SITE}/ai-chatbots",
                     "provider": {"@id": org_id}
                 }
             }
@@ -144,6 +160,12 @@ website = {
     "@id": site_id,
     "url": SITE + '/',
     "name": "VIRELEO",
+    "alternateName": [
+        "VIRELEO Studio",
+        "VIRELEO Agency",
+        "Vireleo",
+        "vireleo.me"
+    ],
     "publisher": {"@id": org_id},
     "inLanguage": "en"
 }
@@ -224,68 +246,37 @@ def build_block(file, path, ptype, crumb, title, desc):
         graph = [
             {
                 "@type": "AboutPage",
-                "@id": f"{SITE}/about.html#webpage",
-                "url": f"{SITE}/about.html",
+                "@id": f"{SITE}/about#webpage",
+                "url": f"{SITE}/about",
                 "name": "About VIRELEO | Modern Digital Engineering Studio",
                 "description": "Learn about VIRELEO, an AI-native digital engineering studio building custom-coded websites, applications, AI automation, and chatbot integrations.",
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
                 "mainEntity": {"@id": org_id},
-                "primaryImageOfPage": {"@id": f"{SITE}/about.html#primaryimage"},
-                "breadcrumb": {"@id": f"{SITE}/about.html#breadcrumb"},
+                "primaryImageOfPage": {"@id": f"{SITE}/about#primaryimage"},
+                "breadcrumb": {"@id": f"{SITE}/about#breadcrumb"},
                 "inLanguage": "en"
             },
             {
                 "@type": "ImageObject",
-                "@id": f"{SITE}/about.html#primaryimage",
+                "@id": f"{SITE}/about#primaryimage",
                 "url": f"{SITE}/images/og-image.jpg",
                 "contentUrl": f"{SITE}/images/og-image.jpg"
             },
-            {
-                "@type": "Organization",
-                "@id": org_id,
-                "name": "VIRELEO",
-                "alternateName": "VIRELEO Studio",
-                "url": f"{SITE}/",
-                "description": "A digital engineering studio building custom-coded websites, applications, AI automation and chatbot integrations.",
-                "logo": {
-                    "@type": "ImageObject",
-                    "@id": f"{SITE}/#logo",
-                    "url": f"{SITE}/icon-512.png",
-                    "contentUrl": f"{SITE}/icon-512.png",
-                    "width": 512,
-                    "height": 512,
-                    "caption": "VIRELEO Logo"
-                },
-                "image": {"@id": f"{SITE}/about.html#primaryimage"},
-                "founder": {
-                    "@type": "Person",
-                    "name": "Ammar Hassan Malik"
-                },
-                "contactPoint": {
-                    "@type": "ContactPoint",
-                    "telephone": "+92 321 5772078",
-                    "email": "fitduo07@gmail.com",
-                    "contactType": "customer service"
-                },
-                "sameAs": [
-                    "https://www.instagram.com/vireleo.me/",
-                    "https://www.linkedin.com/in/vireleo-806625322/"
-                ]
-            },
+            org,
             website,
             {
                 "@type": "BreadcrumbList",
-                "@id": f"{SITE}/about.html#breadcrumb",
+                "@id": f"{SITE}/about#breadcrumb",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
-                    {"@type": "ListItem", "position": 2, "name": "About", "item": f"{SITE}/about.html"}
+                    {"@type": "ListItem", "position": 2, "name": "About", "item": f"{SITE}/about"}
                 ]
             },
             {
                 "@type": "FAQPage",
-                "@id": f"{SITE}/about.html#faq",
-                "url": f"{SITE}/about.html#faq",
+                "@id": f"{SITE}/about#faq",
+                "url": f"{SITE}/about#faq",
                 "mainEntity": [
                     {
                         "@type": "Question",
@@ -318,10 +309,10 @@ def build_block(file, path, ptype, crumb, title, desc):
         graph = [
             {
                 "@type": "Service",
-                "@id": f"{SITE}/app-development.html#service",
+                "@id": f"{SITE}/app-development#service",
                 "name": "App Development",
                 "serviceType": "Custom web and mobile app development",
-                "url": f"{SITE}/app-development.html",
+                "url": f"{SITE}/app-development",
                 "description": "Custom app development for business dashboards, customer portals, internal workflow tools, mobile app experiences, prototypes, MVPs and API integrations.",
                 "provider": {"@id": org_id},
                 "hasOfferCatalog": {
@@ -367,21 +358,21 @@ def build_block(file, path, ptype, crumb, title, desc):
             website,
             {
                 "@type": "WebPage",
-                "@id": f"{SITE}/app-development.html#webpage",
-                "url": f"{SITE}/app-development.html",
+                "@id": f"{SITE}/app-development#webpage",
+                "url": f"{SITE}/app-development",
                 "name": "Custom Web & Mobile App Development — MVP Development Agency | VIRELEO",
                 "description": "App development services for dashboards, portals, internal tools, mobile experiences, prototypes, MVPs and API integrations.",
                 "isPartOf": {"@id": site_id},
-                "about": {"@id": f"{SITE}/app-development.html#service"},
-                "mainEntity": {"@id": f"{SITE}/app-development.html#service"},
-                "breadcrumb": {"@id": f"{SITE}/app-development.html#breadcrumb"}
+                "about": {"@id": f"{SITE}/app-development#service"},
+                "mainEntity": {"@id": f"{SITE}/app-development#service"},
+                "breadcrumb": {"@id": f"{SITE}/app-development#breadcrumb"}
             },
             {
                 "@type": "BreadcrumbList",
-                "@id": f"{SITE}/app-development.html#breadcrumb",
+                "@id": f"{SITE}/app-development#breadcrumb",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
-                    {"@type": "ListItem", "position": 2, "name": "App Development", "item": f"{SITE}/app-development.html"}
+                    {"@type": "ListItem", "position": 2, "name": "App Development", "item": f"{SITE}/app-development"}
                 ]
             }
         ]
@@ -391,27 +382,27 @@ def build_block(file, path, ptype, crumb, title, desc):
             website,
             {
                 "@type": "CollectionPage",
-                "@id": f"{SITE}/blog.html#webpage",
-                "url": f"{SITE}/blog.html",
+                "@id": f"{SITE}/blog#webpage",
+                "url": f"{SITE}/blog",
                 "name": "Engineering Insights & Guides | VIRELEO Digital Studio",
                 "description": "Detailed, research-backed guides covering development costs, tech stack selection, and AI workflow integration.",
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
                 "publisher": {"@id": org_id},
-                "breadcrumb": {"@id": f"{SITE}/blog.html#breadcrumb"},
-                "mainEntity": {"@id": f"{SITE}/blog.html#itemlist"}
+                "breadcrumb": {"@id": f"{SITE}/blog#breadcrumb"},
+                "mainEntity": {"@id": f"{SITE}/blog#itemlist"}
             },
             {
                 "@type": "BreadcrumbList",
-                "@id": f"{SITE}/blog.html#breadcrumb",
+                "@id": f"{SITE}/blog#breadcrumb",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
-                    {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog.html"}
+                    {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog"}
                 ]
             },
             {
                 "@type": "ItemList",
-                "@id": f"{SITE}/blog.html#itemlist",
+                "@id": f"{SITE}/blog#itemlist",
                 "name": "Featured Playbooks",
                 "numberOfItems": 5,
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
@@ -420,31 +411,31 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "@type": "ListItem",
                         "position": 1,
                         "name": "SaaS MVP Development Cost in 2026: Pricing, Features & Budget",
-                        "url": f"{SITE}/blog-cost-to-build-saas-mvp.html"
+                        "url": f"{SITE}/blog-cost-to-build-saas-mvp"
                     },
                     {
                         "@type": "ListItem",
                         "position": 2,
                         "name": "MVP Development Cost in 2026: How Much Does an MVP Cost?",
-                        "url": f"{SITE}/blog-cost-to-build-an-mvp.html"
+                        "url": f"{SITE}/blog-cost-to-build-an-mvp"
                     },
                     {
                         "@type": "ListItem",
                         "position": 3,
                         "name": "Custom Code vs WordPress: Speed, Security & Scalability Comparison for Business",
-                        "url": f"{SITE}/blog-custom-code-vs-wordpress.html"
+                        "url": f"{SITE}/blog-custom-code-vs-wordpress"
                     },
                     {
                         "@type": "ListItem",
                         "position": 4,
                         "name": "How to Automate WhatsApp & Instagram DMs with Custom AI Chatbots (Meta Cloud API)",
-                        "url": f"{SITE}/blog-whatsapp-instagram-ai-chatbot-guide.html"
+                        "url": f"{SITE}/blog-whatsapp-instagram-ai-chatbot-guide"
                     },
                     {
                         "@type": "ListItem",
                         "position": 5,
                         "name": "AI Workflow Automation: How Small Businesses Save 20+ Hours Every Week",
-                        "url": f"{SITE}/blog-ai-workflow-automation-guide.html"
+                        "url": f"{SITE}/blog-ai-workflow-automation-guide"
                     }
                 ]
             }
@@ -455,18 +446,18 @@ def build_block(file, path, ptype, crumb, title, desc):
             website,
             {
                 "@type": "WebPage",
-                "@id": f"{SITE}/capabilities.html#webpage",
-                "url": f"{SITE}/capabilities.html",
+                "@id": f"{SITE}/capabilities#webpage",
+                "url": f"{SITE}/capabilities",
                 "name": "Engineering Capabilities & Technical Stack | VIRELEO",
                 "description": "VIRELEO's core capabilities include website development, applications and software, AI automation, and AI chatbots.",
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
-                "mainEntity": {"@id": f"{SITE}/capabilities.html#capabilities"},
+                "mainEntity": {"@id": f"{SITE}/capabilities#capabilities"},
                 "inLanguage": "en"
             },
             {
                 "@type": "ItemList",
-                "@id": f"{SITE}/capabilities.html#capabilities",
+                "@id": f"{SITE}/capabilities#capabilities",
                 "name": "VIRELEO Core Capabilities",
                 "numberOfItems": 5,
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
@@ -476,11 +467,11 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 1,
                         "item": {
                             "@type": "Service",
-                            "@id": f"{SITE}/website-development.html#service",
+                            "@id": f"{SITE}/website-development#service",
                             "name": "Website development",
                             "serviceType": "Website development",
                             "description": "Fast, responsive websites with clear messaging, accessible layouts, thoughtful interactions and search-friendly foundations.",
-                            "url": f"{SITE}/website-development.html",
+                            "url": f"{SITE}/website-development",
                             "provider": {"@id": org_id}
                         }
                     },
@@ -489,11 +480,11 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 2,
                         "item": {
                             "@type": "Service",
-                            "@id": f"{SITE}/app-development.html#service",
+                            "@id": f"{SITE}/app-development#service",
                             "name": "Mobile app development",
                             "serviceType": "Mobile app development",
                             "description": "Native Android, iOS and cross-platform mobile applications shaped around users and business workflows.",
-                            "url": f"{SITE}/app-development.html",
+                            "url": f"{SITE}/app-development",
                             "provider": {"@id": org_id}
                         }
                     },
@@ -502,11 +493,11 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 3,
                         "item": {
                             "@type": "Service",
-                            "@id": f"{SITE}/saas-development.html#service",
+                            "@id": f"{SITE}/saas-development#service",
                             "name": "SaaS and custom software",
                             "serviceType": "SaaS and MVP engineering",
                             "description": "Scalable multi-tenant SaaS platforms, startup MVP engineering, and subscription web applications.",
-                            "url": f"{SITE}/saas-development.html",
+                            "url": f"{SITE}/saas-development",
                             "provider": {"@id": org_id}
                         }
                     },
@@ -515,11 +506,11 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 4,
                         "item": {
                             "@type": "Service",
-                            "@id": f"{SITE}/ai-automation.html#service",
+                            "@id": f"{SITE}/ai-automation#service",
                             "name": "AI automation",
                             "serviceType": "AI workflow automation",
                             "description": "Connections between routine tasks and business tools that reduce manual work while keeping people in control.",
-                            "url": f"{SITE}/ai-automation.html",
+                            "url": f"{SITE}/ai-automation",
                             "provider": {"@id": org_id}
                         }
                     },
@@ -528,11 +519,11 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 5,
                         "item": {
                             "@type": "Service",
-                            "@id": f"{SITE}/ai-chatbots.html#service",
+                            "@id": f"{SITE}/ai-chatbots#service",
                             "name": "AI chatbots",
                             "serviceType": "AI chatbot development",
                             "description": "Conversational experiences for answering common questions and supporting customer enquiries.",
-                            "url": f"{SITE}/ai-chatbots.html",
+                            "url": f"{SITE}/ai-chatbots",
                             "provider": {"@id": org_id}
                         }
                     }
@@ -543,31 +534,31 @@ def build_block(file, path, ptype, crumb, title, desc):
         graph = [
             {
                 "@type": "ContactPage",
-                "@id": f"{SITE}/contact.html#webpage",
-                "url": f"{SITE}/contact.html",
+                "@id": f"{SITE}/contact#webpage",
+                "url": f"{SITE}/contact",
                 "name": "Contact VIRELEO | Start Your Web, App or AI Project",
                 "description": "Contact VIRELEO about custom website development, mobile app development, AI automation, and chatbot projects.",
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
-                "breadcrumb": {"@id": f"{SITE}/contact.html#breadcrumb"},
-                "hasPart": {"@id": f"{SITE}/contact.html#faq"}
+                "breadcrumb": {"@id": f"{SITE}/contact#breadcrumb"},
+                "hasPart": {"@id": f"{SITE}/contact#faq"}
             },
             org,
             website,
             {
                 "@type": "BreadcrumbList",
-                "@id": f"{SITE}/contact.html#breadcrumb",
+                "@id": f"{SITE}/contact#breadcrumb",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
-                    {"@type": "ListItem", "position": 2, "name": "Contact", "item": f"{SITE}/contact.html"}
+                    {"@type": "ListItem", "position": 2, "name": "Contact", "item": f"{SITE}/contact"}
                 ]
             },
             {
                 "@type": "FAQPage",
-                "@id": f"{SITE}/contact.html#faq",
-                "url": f"{SITE}/contact.html#faq",
+                "@id": f"{SITE}/contact#faq",
+                "url": f"{SITE}/contact#faq",
                 "name": "Frequently asked questions about working with VIRELEO",
-                "isPartOf": {"@id": f"{SITE}/contact.html#webpage"},
+                "isPartOf": {"@id": f"{SITE}/contact#webpage"},
                 "mainEntity": [
                     {
                         "@type": "Question",
@@ -610,25 +601,25 @@ def build_block(file, path, ptype, crumb, title, desc):
             website,
             {
                 "@type": "CollectionPage",
-                "@id": f"{SITE}/work.html#webpage",
-                "url": f"{SITE}/work.html",
+                "@id": f"{SITE}/work#webpage",
+                "url": f"{SITE}/work",
                 "name": "Selected Projects & Engineering Case Studies | VIRELEO",
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
-                "breadcrumb": {"@id": f"{SITE}/work.html#breadcrumb"},
-                "mainEntity": {"@id": f"{SITE}/work.html#projects"}
+                "breadcrumb": {"@id": f"{SITE}/work#breadcrumb"},
+                "mainEntity": {"@id": f"{SITE}/work#projects"}
             },
             {
                 "@type": "BreadcrumbList",
-                "@id": f"{SITE}/work.html#breadcrumb",
+                "@id": f"{SITE}/work#breadcrumb",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
-                    {"@type": "ListItem", "position": 2, "name": "Work", "item": f"{SITE}/work.html"}
+                    {"@type": "ListItem", "position": 2, "name": "Work", "item": f"{SITE}/work"}
                 ]
             },
             {
                 "@type": "ItemList",
-                "@id": f"{SITE}/work.html#projects",
+                "@id": f"{SITE}/work#projects",
                 "name": "VIRELEO selected projects",
                 "numberOfItems": 8,
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
@@ -677,7 +668,7 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 4,
                         "item": {
                             "@type": "CreativeWork",
-                            "@id": f"{SITE}/work.html#whatsapp-dm-automation",
+                            "@id": f"{SITE}/work#whatsapp-dm-automation",
                             "name": "WhatsApp DM Automation",
                             "description": "Automated replies, lead capture and booking flows that run inside WhatsApp conversations.",
                             "image": f"{SITE}/images/projects/whatsapp-dm-wide.jpg",
@@ -689,7 +680,7 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 5,
                         "item": {
                             "@type": "CreativeWork",
-                            "@id": f"{SITE}/work.html#instagram-dm-automation",
+                            "@id": f"{SITE}/work#instagram-dm-automation",
                             "name": "Instagram DM Automation",
                             "description": "Automated, consistent answers to Instagram direct messages so new enquiries are not left waiting.",
                             "image": f"{SITE}/images/projects/instagram-dm-wide.jpg",
@@ -701,7 +692,7 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 6,
                         "item": {
                             "@type": "CreativeWork",
-                            "@id": f"{SITE}/work.html#iot-weather-hailstorm-protection",
+                            "@id": f"{SITE}/work#iot-weather-hailstorm-protection",
                             "name": "IoT Weather and Hailstorm Protection System",
                             "description": "A mobile app connected to IoT sensors that tracks local weather and warns of incoming hailstorms.",
                             "image": f"{SITE}/images/projects/iot-weather.jpg",
@@ -746,12 +737,7 @@ def build_block(file, path, ptype, crumb, title, desc):
             "name": title,
             "description": desc,
             "inLanguage": "en",
-            "isPartOf": {
-                "@type": "WebSite",
-                "@id": site_id,
-                "url": SITE + '/',
-                "name": "VIRELEO"
-            },
+            "isPartOf": {"@id": site_id},
             "about": {"@id": org_id},
             "mainEntity": {"@id": org_id},
             "primaryImageOfPage": {
@@ -796,7 +782,7 @@ def build_block(file, path, ptype, crumb, title, desc):
                 "@type": "Person",
                 "name": "Ammar Hassan Malik",
                 "jobTitle": "Founder & Lead Engineer",
-                "url": SITE + "/about.html"
+                "url": SITE + "/about"
             }
             page["publisher"] = {"@id": org_id}
             page["datePublished"] = "2026-11-01"
@@ -968,9 +954,11 @@ for file, path, ptype, crumb, priority, changefreq in PAGES:
     p.write_text(h, encoding='utf-8')
     print('updated', file)
 
-# Generate Sitemap with proper XML namespaces, priorities, and changefreq
+# Generate Sitemap with proper XML namespaces, priorities, and changefreq (exclude noindex pages)
 sitemap_urls = []
 for file, path, _, _, priority, changefreq in PAGES:
+    if file == 'thank-you.html':
+        continue
     url_entry = (
         f'  <url>\n'
         f'    <loc>{SITE}{path}</loc>\n'
