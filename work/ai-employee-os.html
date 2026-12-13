@@ -283,15 +283,17 @@
     <h2>3. Our Solution</h2>
     <p>VIRELEO architected an asynchronous multi-tenant platform featuring Redis background worker queues, a webhook event bus, role-based workspace permissions, and full audit logging so every automated action remains traceable and reliable.</p>
 
-    <h2>4. Key Features &amp; Technology Stack</h2>
+    <h2>4. Architecture, Key Features &amp; Technology Stack</h2>
+    <p>Instead of relying on fragile third-party no-code zaps that drop records under load, NEXOS runs dedicated Python worker queues backed by Redis and PostgreSQL with full retry logic and organization isolation.</p>
     <ul>
-      <li><strong>Asynchronous Worker Pipelines:</strong> Reliable queue execution for long-running document and CRM automation jobs.</li>
-      <li><strong>Audit Logs &amp; Role Hierarchy:</strong> Multi-user team permissions and transparent activity monitoring.</li>
+      <li><strong>Asynchronous Worker Pipelines:</strong> Reliable Redis-backed job queues execute multi-step document extraction, CRM updates, and webhook dispatches without HTTP timeouts.</li>
+      <li><strong>Audit Logs &amp; Role Hierarchy:</strong> Fine-grained workspace permissions (Admin, Manager, Operator) plus timestamped execution logs for every automated decision.</li>
+      <li><strong>Extensible API Connectors:</strong> Clean adapter modules allow new CRMs, spreadsheets, and messaging webhooks to be plugged in without rewriting core business logic.</li>
       <li><strong>Technology Stack:</strong> Python, FastAPI, PostgreSQL, Redis Queues, Docker, Next.js Dashboard.</li>
     </ul>
 
-    <h2>5. Outcomes &amp; Related Resources</h2>
-    <p>Designed to reclaim 20+ hours of repetitive manual coordination per week. Learn more about our workflow architecture in the <a href="/blog-ai-workflow-automation-guide">AI Workflow Automation Guide</a> or explore <a href="/saas-development">SaaS Engineering</a>.</p>
+    <h2>5. Engineering Outcomes &amp; Related Guides</h2>
+    <p>Delivered as a modular, containerized codebase with reproducible Docker environments and complete Git repository handover. Learn more about replacing expensive Zapier chains in our <a href="/blog-ai-workflow-automation-guide">AI Workflow Automation Guide</a> or explore <a href="/saas-development">SaaS Engineering</a>.</p>
 
     <div class="article-cta-box">
       <h3>Ready to Build an AI Operations Platform?</h3>

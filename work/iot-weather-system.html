@@ -283,15 +283,17 @@
     <h2>3. Our Solution</h2>
     <p>VIRELEO engineered a direct MQTT telemetry ingestion backend in Python coupled with real-time threshold detection algorithms and a responsive Flutter mobile dashboard (iOS &amp; Android) that triggers high-priority emergency push alerts in seconds.</p>
 
-    <h2>4. Key Features &amp; Technology Stack</h2>
+    <h2>4. Architecture, Key Features &amp; Technology Stack</h2>
+    <p>Low-bandwidth field sensors require lightweight messaging rather than heavy REST polling. Our MQTT ingestion pipeline handles intermittent rural connectivity gracefully while keeping mobile push alerts fast and battery-friendly.</p>
     <ul>
-      <li><strong>Real-Time Sensor Telemetry:</strong> Live barometric pressure and micro-weather charting streamed over MQTT.</li>
-      <li><strong>Automated Hailstorm Alerts:</strong> Instant push notifications when atmospheric anomalies cross storm thresholds.</li>
+      <li><strong>Real-Time Sensor Telemetry:</strong> Live barometric pressure, temperature, humidity, and micro-weather charting streamed over MQTT with persistent time-series history.</li>
+      <li><strong>Automated Hailstorm Early Warnings:</strong> Server-side anomaly rules trigger high-priority push notifications across iOS and Android devices as soon as storm thresholds are breached.</li>
+      <li><strong>Single-Codebase Cross-Platform App:</strong> Engineered in Flutter so Android and iOS releases share identical UI polish, sensor charts, and offline alert logs.</li>
       <li><strong>Technology Stack:</strong> Flutter (iOS &amp; Android), MQTT Protocol, Python Backend, Push Notifications, Hardware Telemetry.</li>
     </ul>
 
-    <h2>5. Request a Live Walkthrough</h2>
-    <p>Explore our <a href="/app-development">Mobile App Development Services</a> or estimate mobile MVP pricing in our <a href="/blog-cost-to-build-an-mvp">MVP Development Cost Guide</a>.</p>
+    <h2>5. Engineering Approach &amp; Live Demo</h2>
+    <p>Designed around real-world field reliability with fault-tolerant reconnect logic and clear alert severity tiers. Explore our <a href="/app-development">Mobile App Development Services</a> or estimate mobile MVP timelines and budgets in our <a href="/blog-cost-to-build-an-mvp">MVP Development Cost Guide</a>.</p>
 
     <div class="article-cta-box">
       <h3>Building a Mobile App or IoT Connected Product?</h3>

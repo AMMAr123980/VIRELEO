@@ -283,15 +283,17 @@
     <h2>3. Our Solution</h2>
     <p>VIRELEO built a secure OAuth inbox synchronization pipeline backed by FastAPI, vector embeddings, and structured OpenAI classification. Incoming threads are analyzed in real time, tagged by urgency and intent, and matched against past workspace context so operators simply review and send pre-drafted responses.</p>
 
-    <h2>4. Key Features &amp; Technology Stack</h2>
+    <h2>4. Architecture, Key Features &amp; Technology Stack</h2>
+    <p>MailNexa AI separates inbox ingestion from LLM reasoning using asynchronous event pipelines so user dashboards stay responsive even when thousands of historical threads are indexed.</p>
     <ul>
-      <li><strong>Autonomous Priority Triage:</strong> Categorizes emails into urgent support, sales leads, billing, and low-priority updates.</li>
-      <li><strong>Thread Summaries &amp; Drafts:</strong> Generates concise summaries and brand-aligned response drafts grounded in team knowledge bases.</li>
+      <li><strong>Autonomous Priority Triage:</strong> Classifies incoming messages into urgent support escalations, qualified sales inquiries, billing notices, and low-priority updates.</li>
+      <li><strong>Semantic Thread Summaries &amp; Drafts:</strong> Vector search retrieves past customer context and approved company playbooks so drafted replies stay accurate, polite, and grounded in real documentation.</li>
+      <li><strong>Human-in-the-Loop Controls:</strong> Operators review, edit, and dispatch drafted replies in one click rather than risking unverified automated emails to VIP clients.</li>
       <li><strong>Technology Stack:</strong> Next.js UI, Python / FastAPI, OpenAI API, Vector Search, SendGrid API, Supabase Auth.</li>
     </ul>
 
-    <h2>5. Outcomes &amp; Related Guides</h2>
-    <p>Eliminates repetitive inbox sorting with human-in-the-loop draft controls. Read our <a href="/blog-ai-workflow-automation-guide">AI Workflow Automation Guide</a> or explore our <a href="/ai-automation">AI Automation Services</a>.</p>
+    <h2>5. Engineering Delivery &amp; Practical Takeaways</h2>
+    <p>Built with strict OAuth scope isolation, encrypted token storage, and deterministic JSON classification schemas to prevent hallucinated tags. Read our full technical breakdown in the <a href="/blog-ai-workflow-automation-guide">AI Workflow Automation Guide</a> or explore our <a href="/ai-automation">AI Automation Services</a>.</p>
 
     <div class="article-cta-box">
       <h3>Want Custom Email or Inbox AI Automation?</h3>

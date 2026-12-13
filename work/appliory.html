@@ -283,15 +283,18 @@
     <h2>3. Our Solution</h2>
     <p>VIRELEO engineered a custom client-side rendering architecture in Next.js and TypeScript using browser-native WebAssembly/Canvas processing pipelines. Files are inspected and transformed directly inside the visitor's browser with sub-100ms feedback, paired with Supabase auth and Stripe checkout for premium capabilities.</p>
 
-    <h2>4. Key Features &amp; Technology Stack</h2>
+    <h2>4. Architecture, Key Features &amp; Technology Stack</h2>
+    <p>Instead of spinning up heavy Docker PDF workers, every core transformation runs inside isolated browser memory buffers. This architecture removes server bottlenecks during traffic spikes, guarantees user documents never touch remote storage unless explicitly exported, and keeps monthly infrastructure costs predictable.</p>
     <ul>
-      <li><strong>Zero-Upload Client Processing:</strong> Instant PDF management, dark-mode contrast inversion, and image utilities executed locally in the browser.</li>
-      <li><strong>Responsive Multi-Tool Workspace:</strong> Lightweight, distraction-free UI across desktop and mobile browsers.</li>
+      <li><strong>Zero-Upload Client Processing:</strong> Instant PDF management, dark-mode contrast inversion, document checks, and image utilities executed locally in the browser with sub-100ms feedback.</li>
+      <li><strong>Edge-Cached Application Delivery:</strong> Static and dynamic Next.js routes served globally over Vercel Edge CDN for fast First Contentful Paint on desktop and mobile connections.</li>
+      <li><strong>Subscription &amp; Account Layer:</strong> Clean authentication and Stripe Checkout workflows enabling future pro-tier features without re-architecting the core engine.</li>
       <li><strong>Technology Stack:</strong> Next.js 15, TypeScript, Tailwind CSS, Supabase, Stripe API, Vercel Edge CDN.</li>
     </ul>
 
-    <h2>5. Outcomes &amp; Deliverables</h2>
-    <p>Delivered from discovery to live launch in 4 weeks with complete source-code ownership, clean deployment pipelines, and sub-second page transitions. Explore more SaaS builds in our <a href="/blog-production-saas-mvp-under-10k">SaaS MVP Under $10,000 guide</a>.</p>
+    <h2>5. Engineering Delivery Process &amp; Outcomes</h2>
+    <p>VIRELEO executed the build across four weekly sprints: architecture blueprint and tool UX wireframes (Week 1), client-side document engine and contrast/image processors (Weeks 2–3), and Stripe/Supabase integration plus cross-browser QA testing (Week 4). The client received full GitHub repository ownership, clean TypeScript interfaces, and zero-maintenance edge deployment.</p>
+    <p>Explore how similar browser SaaS MVPs are scoped and priced in our <a href="/blog-production-saas-mvp-under-10k">SaaS MVP Under $10,000 guide</a> or browse <a href="/saas-development">SaaS &amp; MVP Development Services</a>.</p>
 
     <div class="article-cta-box">
       <h3>Building a Similar Browser SaaS or Utility Platform?</h3>
