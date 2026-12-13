@@ -33,11 +33,16 @@ PAGES = [  # file, path, schema type, breadcrumb name, priority, changefreq
     ('capabilities.html', '/capabilities', 'CollectionPage', 'Capabilities', '0.8', 'monthly'),
     ('about.html', '/about', 'AboutPage', 'About', '0.7', 'monthly'),
     ('blog.html', '/blog', 'CollectionPage', 'Blog', '0.85', 'weekly'),
+    ('blog-production-saas-mvp-under-10k.html', '/blog-production-saas-mvp-under-10k', 'BlogPosting', 'SaaS MVP Under $10,000', '0.9', 'monthly'),
     ('blog-cost-to-build-saas-mvp.html', '/blog-cost-to-build-saas-mvp', 'BlogPosting', 'SaaS MVP Cost', '0.85', 'monthly'),
     ('blog-cost-to-build-an-mvp.html', '/blog-cost-to-build-an-mvp', 'BlogPosting', 'MVP Development Cost', '0.85', 'monthly'),
     ('blog-custom-code-vs-wordpress.html', '/blog-custom-code-vs-wordpress', 'BlogPosting', 'Custom Code vs WordPress', '0.85', 'monthly'),
     ('blog-whatsapp-instagram-ai-chatbot-guide.html', '/blog-whatsapp-instagram-ai-chatbot-guide', 'BlogPosting', 'WhatsApp & Instagram AI Bots', '0.85', 'monthly'),
     ('blog-ai-workflow-automation-guide.html', '/blog-ai-workflow-automation-guide', 'BlogPosting', 'AI Workflow Automation', '0.85', 'monthly'),
+    ('work/appliory.html', '/work/appliory', 'WebPage', 'Appliory Case Study', '0.8', 'monthly'),
+    ('work/mailnexa-ai.html', '/work/mailnexa-ai', 'WebPage', 'MailNexa AI Case Study', '0.8', 'monthly'),
+    ('work/ai-employee-os.html', '/work/ai-employee-os', 'WebPage', 'NEXOS AI Employee OS Case Study', '0.8', 'monthly'),
+    ('work/iot-weather-system.html', '/work/iot-weather-system', 'WebPage', 'IoT Weather System Case Study', '0.8', 'monthly'),
     ('contact.html', '/contact', 'ContactPage', 'Contact', '0.8', 'monthly'),
     ('thank-you.html', '/thank-you', 'WebPage', 'Thank You', '0.3', 'yearly'),
     ('privacy-policy.html', '/privacy-policy', 'WebPage', 'Privacy Policy', '0.5', 'yearly'),
@@ -406,36 +411,42 @@ def build_block(file, path, ptype, crumb, title, desc):
                 "@type": "ItemList",
                 "@id": f"{SITE}/blog#itemlist",
                 "name": "Featured Playbooks",
-                "numberOfItems": 5,
+                "numberOfItems": 6,
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": [
                     {
                         "@type": "ListItem",
                         "position": 1,
+                        "name": "How to Build a Production-Ready SaaS MVP Under $10,000 in 2026",
+                        "url": f"{SITE}/blog-production-saas-mvp-under-10k"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
                         "name": "SaaS MVP Development Cost in 2026: Pricing, Features & Budget",
                         "url": f"{SITE}/blog-cost-to-build-saas-mvp"
                     },
                     {
                         "@type": "ListItem",
-                        "position": 2,
+                        "position": 3,
                         "name": "MVP Development Cost in 2026: How Much Does an MVP Cost?",
                         "url": f"{SITE}/blog-cost-to-build-an-mvp"
                     },
                     {
                         "@type": "ListItem",
-                        "position": 3,
+                        "position": 4,
                         "name": "Custom Code vs WordPress: Speed, Security & Scalability Comparison for Business",
                         "url": f"{SITE}/blog-custom-code-vs-wordpress"
                     },
                     {
                         "@type": "ListItem",
-                        "position": 4,
+                        "position": 5,
                         "name": "How to Automate WhatsApp & Instagram DMs with Custom AI Chatbots (Meta Cloud API)",
                         "url": f"{SITE}/blog-whatsapp-instagram-ai-chatbot-guide"
                     },
                     {
                         "@type": "ListItem",
-                        "position": 5,
+                        "position": 6,
                         "name": "AI Workflow Automation: How Small Businesses Save 20+ Hours Every Week",
                         "url": f"{SITE}/blog-ai-workflow-automation-guide"
                     }
@@ -753,13 +764,21 @@ def build_block(file, path, ptype, crumb, title, desc):
         }
         if crumb:
             page["breadcrumb"] = {"@id": url + '#breadcrumb'}
-            graph.append({
-                "@type": "BreadcrumbList",
-                "@id": url + '#breadcrumb',
-                "itemListElement": [
+            if file.startswith('work/'):
+                crumb_items = [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + '/'},
+                    {"@type": "ListItem", "position": 2, "name": "Work", "item": SITE + '/work'},
+                    {"@type": "ListItem", "position": 3, "name": crumb, "item": url}
+                ]
+            else:
+                crumb_items = [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + '/'},
                     {"@type": "ListItem", "position": 2, "name": crumb, "item": url}
                 ]
+            graph.append({
+                "@type": "BreadcrumbList",
+                "@id": url + '#breadcrumb',
+                "itemListElement": crumb_items
             })
         service_pages = {
             'website-development.html': ('Custom Website Development Services', 'Custom-coded business websites, web applications, landing pages, and scalable e-commerce storefronts.'),
@@ -921,6 +940,134 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Yes. With VIRELEO, you retain 100% intellectual property ownership. Private GitHub repositories, database credentials, and production deployment pipelines are handed over directly to your team upon completion."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-production-saas-mvp-under-10k.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What agencies can build a production-ready SaaS MVP under $10,000?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Lean, founder-led engineering studios like VIRELEO build custom-coded, production-ready SaaS MVPs between $4,500 and $9,500 in 4 to 6 weeks with fixed-scope milestones and 100% private GitHub code ownership."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What compromises are required to stay under $10,000?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Zero compromises on code quality, security, or database design. Instead, secondary nice-to-have features like native mobile binaries or SAML SSO are deferred to Phase 2 after initial paying customers validate the core workflow."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Do I own the source code and cloud accounts after launch?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, 100%. All private GitHub repositories, PostgreSQL databases, Vercel hosting, and Stripe accounts belong entirely to you with zero ongoing agency license fees."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-whatsapp-instagram-ai-chatbot-guide.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Can WhatsApp ban my business number for using an AI chatbot?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No, provided the bot runs through the official WhatsApp Business Cloud API hosted by Meta rather than unofficial browser-scraping tools. VIRELEO configures verified Meta developer apps with compliant rate limits."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does a WhatsApp AI chatbot cost to build and run monthly?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A custom-coded WhatsApp AI chatbot costs $1,200 to $3,400 to engineer depending on CRM and calendar integrations. Monthly server and LLM API token costs typically run between $15 and $60 per month."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Can the bot answer questions using our private PDF documents or catalog?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. We index your website pages, product catalogs, pricing tiers, and internal PDFs into a vector store so every reply is grounded strictly in your verified documentation."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-ai-workflow-automation-guide.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Can AI automation work with our existing CRM and accounting tools?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Any platform with REST or GraphQL APIs or webhook support—including HubSpot, Salesforce, Google Workspace, Slack, Stripe, QuickBooks, Shopify, Notion, and Airtable—can be integrated seamlessly."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does custom AI workflow automation cost?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Focused single-workflow pipelines such as automated lead triage, invoice parsing, or CRM sync typically cost $1,500 to $3,500, while comprehensive multi-agent workspaces range from $4,500 to $8,500."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Why hire an AI workflow automation agency instead of building on Zapier?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "An AI workflow automation agency builds custom code with Redis retry queues, deterministic database logging, and zero per-task Zapier markup—saving hundreds of dollars monthly at high volume."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-custom-code-vs-wordpress.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Can I edit text and images on a custom-coded website?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. We structure your codebase cleanly or connect a lightweight headless CMS so your team can update copy, case studies, and blog posts safely without breaking layouts."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How does custom code help my website rank higher on Google?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Custom-coded websites eliminate render-blocking plugin scripts and bloated DOM trees, achieving 95–100 Lighthouse Core Web Vitals and fast search engine crawlability."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does a custom-coded business website cost?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Most custom-coded marketing websites built by VIRELEO range between $1,500 and $4,500 and launch within 1 to 3 weeks with full source-code ownership."
                         }
                     }
                 ]
