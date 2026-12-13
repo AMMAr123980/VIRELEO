@@ -1960,15 +1960,17 @@ button, input, select, textarea { max-width: 100%; }
 @media (min-width: 981px) {
   .hero2-stage { max-width: 1920px; left: 50%; right: auto; transform: translateX(-50%); }
   .hero2-img { -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 9%), linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(180deg, transparent 0, #000 9%), linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%); mask-composite: intersect; }
-  .hero2-copy { top: 9.2cqw; left: 4.4cqw; }
-  .hero2-copy h1 { font-size: 2.85cqw; line-height: 1.12; letter-spacing: -.02em; font-weight: 700; }
-  .hero2-lead { font-size: 1.08cqw; line-height: 1.75cqw; max-width: 27cqw; margin-top: 1.8cqw; letter-spacing: 0; }
-  .hero2-actions { margin-top: 2.2cqw; gap: 1cqw; }
+  .hero2-copy { top: 6.2cqw; left: 4.4cqw; max-width: 41cqw; }
+  .hero2-copy h1 { font-size: 2.75cqw; line-height: 1.08; letter-spacing: -.025em; font-weight: 800; white-space: normal; max-width: 41cqw; }
+  .hero2-lead { font-size: 1.05cqw; line-height: 1.65cqw; max-width: 31cqw; margin-top: 1.35cqw; letter-spacing: 0; }
+  .hero2-actions { margin-top: 1.75cqw; gap: 1cqw; }
   .h2btn { height: 2.7cqw; padding: 0 1.8cqw; font-size: .95cqw; }
   .h2btn svg { width: .95cqw; height: .95cqw; }
 }
 @media (min-width: 981px) and (max-width: 1250px) {
-  .hero2-copy h1 { font-size: 3.1cqw; } .hero2-lead { font-size: 1.15cqw; line-height: 1.85cqw; }
+  .hero2-copy { top: 5.8cqw; max-width: 42cqw; }
+  .hero2-copy h1 { font-size: 2.85cqw; max-width: 42cqw; }
+  .hero2-lead { font-size: 1.12cqw; line-height: 1.72cqw; max-width: 32cqw; }
 }
 @media (min-width: 981px) { .hero2 { min-height: min(100svh, calc(min(100vw, 1920px) * .4435 + 110px)); } }
 
