@@ -2894,4 +2894,120 @@ h1, h2, h3, h4 {
   }
 }
 
+/* --- FAQ Accordion: collapsed by default with interactive + / - icon button -- */
+.faq-list {
+  border-top: 1px solid rgba(16, 28, 54, 0.12) !important;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(16, 28, 54, 0.12) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  transition: background-color 0.2s ease;
+}
+
+.faq-item summary {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  cursor: pointer;
+  list-style: none !important;
+  padding: 20px 4px !important;
+  font-family: var(--font-head, "Plus Jakarta Sans", sans-serif);
+  font-size: clamp(1.04rem, 1.35vw, 1.18rem);
+  font-weight: 650;
+  line-height: 1.45;
+  letter-spacing: -0.012em;
+  color: #0b1329 !important;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none !important;
+}
+
+.faq-item summary::marker {
+  display: none !important;
+  content: "";
+}
+
+.faq-item summary::after {
+  content: "+" !important;
+  position: static !important;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1;
+  color: #477bff !important;
+  background: rgba(71, 123, 255, 0.08);
+  border: 1px solid rgba(71, 123, 255, 0.24);
+  transition: background 0.22s ease, color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.faq-item summary:hover {
+  color: #477bff !important;
+}
+
+.faq-item summary:hover::after,
+.faq-item[open] summary::after {
+  background: linear-gradient(135deg, #1fc6d6, #477bff);
+  border-color: transparent;
+  color: #ffffff !important;
+  box-shadow: 0 8px 20px -8px rgba(71, 123, 255, 0.65);
+}
+
+.faq-item[open] summary {
+  color: #1e4ed8 !important;
+}
+
+.faq-item[open] summary::after {
+  content: "−" !important;
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid #477bff !important;
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+.faq-item p,
+.faq-item [itemprop="text"] {
+  margin: 0 !important;
+  padding: 0 54px 22px 4px !important;
+  max-width: 780px;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: #3e4c66 !important;
+}
+
+@media (max-width: 600px) {
+  .faq-item summary {
+    padding: 17px 0 !important;
+    gap: 14px;
+    font-size: 1rem;
+  }
+
+  .faq-item summary::after {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 1.15rem;
+  }
+
+  .faq-item p,
+  .faq-item [itemprop="text"] {
+    padding: 0 0 18px 0 !important;
+    font-size: 0.94rem;
+  }
+}
+
 /* END design-polish */
