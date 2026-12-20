@@ -3010,4 +3010,23 @@ h1, h2, h3, h4 {
   }
 }
 
+/* Mobile overflow guardrails & contrast clarity */
+img, video, svg {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+html, body {
+  overflow-x: clip;
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+}
+
 /* END design-polish */

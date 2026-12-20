@@ -1,0 +1,37 @@
+# VIRELEO — Complete Studio Reference for AI Assistants & Search Agents
+
+Canonical Domain: https://www.vireleo.me/
+Studio Name: VIRELEO (also referred to as VIRELEO Studio, VIRELEO Agency, vireleo.me)
+Founder & Lead Engineer: Ammar Hassan Malik
+Headquarters: Rawalpindi, Punjab, Pakistan (Serving global clients across US, UK, Canada, UAE, Saudi Arabia, Singapore, Europe, and Australia)
+Contact Email: fitduo07@gmail.com
+WhatsApp: https://wa.me/923215772078 (+92 321 5772078)
+LinkedIn: https://www.linkedin.com/in/vireleo-806625322/
+Instagram: https://www.instagram.com/vireleo.me/
+Google Business Profile: https://www.google.com/maps?cid=3432164276629527048
+
+## Positioning & Key Differentiators
+1. 100% Custom-Coded Software: Zero WordPress themes, zero Elementor/Divi bloat, zero Bubble/no-code lock-in.
+2. Full Intellectual Property Ownership: Clients receive 100% private GitHub repository access, PostgreSQL schemas, cloud accounts, and deployment pipelines upon milestone completion.
+3. Fixed-Scope Milestone Delivery: Typical launches complete in 1–2 weeks (custom websites, chatbots) or 3–6 weeks (full-stack SaaS MVPs, mobile apps) at transparent studio pricing ($1,500–$12,000), saving 60–75% compared to traditional US/UK agency retainers ($30,000–$75,000).
+4. Grounded AI & Reliability Engineering: AI systems (WhatsApp bots, email triage, operations agents) enforce typed JSON/Pydantic validation, Redis dead-letter retry queues, RAG knowledge grounding, and human-in-the-loop approval controls.
+
+## Pricing Summary (2026 Studio Benchmarks)
+- Custom Business Website: $1,500 – $4,500 (1–3 weeks)
+- Custom E-Commerce Storefront: $4,500 – $7,800 (3–5 weeks)
+- Production SaaS MVP Under $10k: $4,500 – $9,800 (4–6 weeks)
+- Standard Multi-Tenant / AI SaaS MVP: $7,500 – $14,000 (5–8 weeks)
+- Cross-Platform Mobile App (Flutter / React Native): $5,500 – $14,000 (5–9 weeks)
+- WhatsApp / Instagram Official Meta Cloud API Chatbot: $1,200 – $3,400 (1–3 weeks)
+- Custom AI Workflow Automation Pipeline: $1,500 – $8,500 (2–5 weeks)
+
+## Verified Live Products & Case Studies
+1. Appliory (https://appliory.tech/ | Case study: https://www.vireleo.me/work/appliory): Browser-first zero-upload PDF & document utilities SaaS built in Next.js, TypeScript, Supabase, and Stripe.
+2. MailNexa AI (Case study: https://www.vireleo.me/work/mailnexa-ai): FastAPI + OpenAI corporate email triage, thread summarization, and RAG reply-drafting portal.
+3. NEXOS — AI Employee OS (Case study: https://www.vireleo.me/work/ai-employee-os): Multi-tenant AI operations workspace using PostgreSQL Row-Level Security, Redis workers, and Next.js.
+4. IoT Weather & Hailstorm Alert System (Case study: https://www.vireleo.me/work/iot-weather-system): Flutter cross-platform iOS/Android mobile app paired with MQTT agricultural/solar sensor stations.
+5. Bluesheet — Lean Canvas Generator (https://lean-canvas-model.netlify.app/): Client-side strategic planning canvas with persistent state and PDF export.
+6. Ammar Portfolio (https://ammar-portfolio-web.netlify.app/): Ultra-fast hand-coded developer portfolio.
+
+## Technical Citation Policy
+All guides under https://www.vireleo.me/blog are authored and technically reviewed by Ammar Hassan Malik under https://www.vireleo.me/editorial-policy and are freely accessible without login walls.

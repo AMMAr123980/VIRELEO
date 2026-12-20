@@ -26,28 +26,28 @@ const CATS = {
 const PROJECTS = [
   { id: "appliory", cat: "web", title: "Appliory",
     desc: "A web platform providing free document checking, PDF management and image processing tools directly in the browser.",
-    url: "https://appliory.tech/", shot: "images/projects/appliory.jpg" },
+    url: "https://appliory.tech/", shot: "images/projects/appliory.webp" },
   { id: "portfolio", cat: "web", title: "Ammar Portfolio",
     desc: "A responsive personal portfolio presenting skills, projects and contact details in a clean, fast layout.",
-    url: "https://ammar-portfolio-web.netlify.app/", shot: "images/projects/ammar-portfolio.jpg" },
+    url: "https://ammar-portfolio-web.netlify.app/", shot: "images/projects/ammar-portfolio.webp" },
   { id: "lean-canvas", cat: "web", title: "Lean Canvas Model",
     desc: "A web tool for laying out a business idea on the Lean Canvas: problem, solution, customers, revenue and more.",
-    url: "https://lean-canvas-model.netlify.app/", shot: "images/projects/lean-canvas-model.jpg" },
+    url: "https://lean-canvas-model.netlify.app/", shot: "images/projects/lean-canvas-model.webp" },
   { id: "whatsapp-dm", cat: "chatbot", title: "WhatsApp DM Automation",
     desc: "Automated replies, lead capture and booking flows that run inside your WhatsApp conversations.",
-    shot: "images/projects/whatsapp-dm-wide.jpg" },
+    shot: "images/projects/whatsapp-dm-wide.webp" },
   { id: "instagram-dm", cat: "chatbot", title: "Instagram DM Automation",
     desc: "Instant, consistent answers to Instagram direct messages, so new enquiries are never left waiting.",
-    shot: "images/projects/instagram-dm-wide.jpg" },
+    shot: "images/projects/instagram-dm-wide.webp" },
   { id: "iot-weather", cat: "app", title: "IoT Weather and Hailstorm Protection System",
     desc: "A mobile app connected to IoT sensors that tracks local weather and warns of incoming hailstorms so crops and property can be protected in time.",
-    shot: "images/projects/iot-weather.jpg" },
+    shot: "images/projects/iot-weather.webp" },
   { id: "ai-employee-os", cat: "automation", title: "AI Employee OS",
     desc: "An AI-powered workspace that takes on routine business tasks, like an extra member of the team.",
-    url: "https://ai-employee-os-lhqy.vercel.app/", shot: "images/projects/ai-employee-os.jpg" },
+    url: "https://ai-employee-os-lhqy.vercel.app/", shot: "images/projects/ai-employee-os.webp" },
   { id: "mailnexa", cat: "automation", title: "MailNexa AI",
     desc: "An email intelligence system that sorts incoming mail, summarizes it and helps you respond faster.",
-    url: "https://email-intelligence-system-seven.vercel.app/select-portal", shot: "images/projects/mailnexa-ai.jpg" }
+    url: "https://email-intelligence-system-seven.vercel.app/select-portal", shot: "images/projects/mailnexa-ai.webp" }
 ];
 
 const CAPABILITIES = [
@@ -317,7 +317,7 @@ const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke
   };
   const thumb = (p) =>
     '<div class="thumb" data-cat="' + p.cat + '">' + mock[p.cat](p) +
-    (p.shot ? '<img src="' + esc(p.shot) + '" alt="' + esc(p.title) + ' preview" loading="lazy" onerror="this.remove()">' : "") + "</div>";
+    (p.shot ? '<img src="' + esc(p.shot) + '" alt="' + esc(p.title) + ' preview" loading="lazy" width="1200" height="900" decoding="async" onerror="this.remove()">' : "") + "</div>";
   const card = (p, i) =>
     '<article class="card" data-reveal style="--d:' + (i % 2) * 110 + '">' + thumb(p) +
     "<h3>" + esc(p.title) + "</h3><p>" + esc(p.desc) + "</p>" +

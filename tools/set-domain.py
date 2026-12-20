@@ -13,7 +13,7 @@ Features:
 - Dynamic Google-compliant XML Sitemap with priorities and changefreq
 - Explicit Googlebot & Googlebot-Favicon permissions in robots.txt
 """
-import sys, re, json, datetime, pathlib, html
+import sys, re, json, datetime, pathlib, html, subprocess
 
 if len(sys.argv) != 2 or not re.match(r'^https://[a-z0-9.-]+\.[a-z]{2,}(:\d+)?$', sys.argv[1].rstrip('/'), re.I):
     sys.exit('Usage: python tools/set-domain.py https://vireleo.me   (must start with https://, no path)')
@@ -52,6 +52,7 @@ PAGES = [  # file, path, schema type, breadcrumb name, priority, changefreq
     ('privacy-policy.html', '/privacy-policy', 'WebPage', 'Privacy Policy', '0.5', 'yearly'),
     ('terms-of-service.html', '/terms-of-service', 'WebPage', 'Terms of Service', '0.5', 'yearly'),
     ('disclaimer.html', '/disclaimer', 'WebPage', 'Disclaimer', '0.5', 'yearly'),
+    ('editorial-policy.html', '/editorial-policy', 'WebPage', 'Editorial Policy', '0.6', 'yearly'),
 ]
 
 SERVICES = [
@@ -100,13 +101,27 @@ org = {
     "description": "A digital engineering studio building custom-coded websites, applications, AI automation and chatbot integrations.",
     "founder": {
         "@type": "Person",
+        "@id": f"{SITE}/#founder",
         "name": "Ammar Hassan Malik",
-        "jobTitle": "Founder & Lead Engineer"
+        "jobTitle": "Founder & Lead Engineer",
+        "url": f"{SITE}/about",
+        "sameAs": [
+            "https://www.linkedin.com/in/vireleo-806625322/",
+            "https://www.instagram.com/vireleo.me/"
+        ]
+    },
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rawalpindi",
+        "addressRegion": "Punjab",
+        "addressCountry": "PK"
     },
     "contactPoint": {
         "@type": "ContactPoint",
         "email": "fitduo07@gmail.com",
-        "telephone": "+92 321 5772078"
+        "telephone": "+92 321 5772078",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Urdu"]
     },
     "areaServed": "Worldwide",
     "sameAs": [
@@ -180,7 +195,12 @@ website = {
         "vireleo.me"
     ],
     "publisher": {"@id": org_id},
-    "inLanguage": "en"
+    "inLanguage": "en",
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": f"{SITE}/blog?q={{search_term_string}}",
+        "query-input": "required name=search_term_string"
+    }
 }
 
 def build_block(file, path, ptype, crumb, title, desc):
@@ -190,11 +210,11 @@ def build_block(file, path, ptype, crumb, title, desc):
             org,
             website,
             {
-                "@type": ["WebPage", "FAQPage"],
+                "@type": "WebPage",
                 "@id": f"{SITE}/#webpage",
                 "url": f"{SITE}/",
-                "name": "VIRELEO — Custom Web Development & AI Automation Agency",
-                "description": "Global custom web development company and AI automation agency engineering custom web apps, mobile apps and SaaS platforms for growing businesses worldwide.",
+                "name": title,
+                "description": desc,
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
                 "publisher": {"@id": org_id},
@@ -202,7 +222,12 @@ def build_block(file, path, ptype, crumb, title, desc):
                     "@type": "ImageObject",
                     "url": f"{SITE}/images/og-image.jpg"
                 },
-                "inLanguage": "en",
+                "inLanguage": "en"
+            },
+            {
+                "@type": "FAQPage",
+                "@id": f"{SITE}/#faq",
+                "url": f"{SITE}/#faq",
                 "mainEntity": [
                     {
                         "@type": "Question",
@@ -492,11 +517,20 @@ def build_block(file, path, ptype, crumb, title, desc):
                 "@id": f"{SITE}/capabilities#webpage",
                 "url": f"{SITE}/capabilities",
                 "name": "Engineering Capabilities & Technical Stack | VIRELEO",
-                "description": "VIRELEO's core capabilities include website development, applications and software, AI automation, and AI chatbots.",
+                "description": desc,
                 "isPartOf": {"@id": site_id},
                 "about": {"@id": org_id},
                 "mainEntity": {"@id": f"{SITE}/capabilities#capabilities"},
+                "breadcrumb": {"@id": f"{SITE}/capabilities#breadcrumb"},
                 "inLanguage": "en"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": f"{SITE}/capabilities#breadcrumb",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Capabilities", "item": f"{SITE}/capabilities"}
+                ]
             },
             {
                 "@type": "ItemList",
@@ -829,8 +863,11 @@ def build_block(file, path, ptype, crumb, title, desc):
             }
         if ptype == 'BlogPosting':
             page["headline"] = title
+            page["image"] = f"{SITE}/images/og-image.jpg"
+            page["mainEntityOfPage"] = {"@type": "WebPage", "@id": url + "#webpage"}
             page["author"] = {
                 "@type": "Person",
+                "@id": f"{SITE}/#founder",
                 "name": "Ammar Hassan Malik",
                 "jobTitle": "Founder & Lead Engineer",
                 "url": SITE + "/about"
@@ -1200,10 +1237,11 @@ def build_block(file, path, ptype, crumb, title, desc):
             })
         graph.append(page)
 
-    ld = json.dumps([{"@context": "https://schema.org", "@graph": graph}], indent=2, ensure_ascii=False)
+    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=2, ensure_ascii=False)
     return (
         f'<!--seo:start-->\n'
         f'<link rel="canonical" href="{url}">\n'
+        f'<link rel="alternate" type="text/plain" title="LLMs Context" href="{SITE}/llms.txt">\n'
         f'<meta property="og:url" content="{url}">\n'
         f'<meta property="og:type" content="website">\n'
         f'<meta property="og:site_name" content="VIRELEO">\n'
@@ -1229,6 +1267,18 @@ FAVICON_BLOCK = (
     f'<meta name="msapplication-TileColor" content="#0a0f1f">'
 )
 
+def get_lastmod(rel_file):
+    try:
+        out = subprocess.check_output(
+            ['git', '-C', str(ROOT), 'log', '-1', '--format=%cs', rel_file],
+            stderr=subprocess.DEVNULL
+        ).decode('utf-8').strip()
+        if re.match(r'^\d{4}-\d{2}-\d{2}$', out):
+            return out
+    except Exception:
+        pass
+    return TODAY
+
 for file, path, ptype, crumb, priority, changefreq in PAGES:
     p = ROOT / file
     if not p.exists():
@@ -1242,14 +1292,20 @@ for file, path, ptype, crumb, priority, changefreq in PAGES:
     # Clean legacy static Organization block if any
     h = re.sub(r'<script type="application/ld\+json">\s*\{\s*"@context": "https://schema.org",\s*"@type": "Organization".*?</script>\s*', '', h, count=1, flags=re.S)
 
-    # Standardize favicon links with absolute URLs
-    h = re.sub(
-        r'<link rel="(?:shortcut )?icon".*?>\s*(?:<link rel="(?:shortcut )?icon".*?>\s*)*(?:<link rel="apple-touch-icon".*?>\s*)*(?:<link rel="manifest".*?>\s*)*(?:<meta name="msapplication-TileColor".*?>\s*)?',
-        FAVICON_BLOCK + '\n',
-        h,
-        count=1,
-        flags=re.S
-    )
+    # Standardize favicon links with absolute URLs (or inject if missing)
+    if re.search(r'<link rel="(?:shortcut )?icon"', h):
+        h = re.sub(
+            r'<link rel="(?:shortcut )?icon".*?>\s*(?:<link rel="(?:shortcut )?icon".*?>\s*)*(?:<link rel="apple-touch-icon".*?>\s*)*(?:<link rel="manifest".*?>\s*)*(?:<meta name="msapplication-TileColor".*?>\s*)?',
+            FAVICON_BLOCK + '\n',
+            h,
+            count=1,
+            flags=re.S
+        )
+    else:
+        if '<!--seo:start-->' in h:
+            h = h.replace('<!--seo:start-->', FAVICON_BLOCK + '\n<!--seo:start-->', 1)
+        else:
+            h = h.replace('</head>', FAVICON_BLOCK + '\n</head>', 1)
 
     # Build and insert SEO block
     block = build_block(file, path, ptype, crumb, title, desc)
@@ -1261,15 +1317,16 @@ for file, path, ptype, crumb, priority, changefreq in PAGES:
     p.write_text(h, encoding='utf-8')
     print('updated', file)
 
-# Generate Sitemap with proper XML namespaces, priorities, and changefreq (exclude noindex pages)
+# Generate Sitemap with proper XML namespaces, priorities, and realistic per-file lastmod (exclude noindex pages)
 sitemap_urls = []
 for file, path, _, _, priority, changefreq in PAGES:
     if file == 'thank-you.html':
         continue
+    lmod = get_lastmod(file)
     url_entry = (
         f'  <url>\n'
         f'    <loc>{SITE}{path}</loc>\n'
-        f'    <lastmod>{TODAY}</lastmod>\n'
+        f'    <lastmod>{lmod}</lastmod>\n'
         f'    <changefreq>{changefreq}</changefreq>\n'
         f'    <priority>{priority}</priority>\n'
         f'  </url>\n'

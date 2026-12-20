@@ -1,0 +1,50 @@
+{
+  "name": "VIRELEO",
+  "description": "AI-native digital engineering studio building custom-coded websites, SaaS MVPs, cross-platform mobile apps, AI workflow automation, and WhatsApp/Instagram chatbots with 100% source code ownership.",
+  "url": "https://www.vireleo.me/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "VIRELEO",
+    "founder": "Ammar Hassan Malik",
+    "url": "https://www.vireleo.me/about",
+    "email": "fitduo07@gmail.com",
+    "whatsapp": "https://wa.me/923215772078"
+  },
+  "documentation": {
+    "llms_txt": "https://www.vireleo.me/llms.txt",
+    "llms_full_txt": "https://www.vireleo.me/llms-full.txt",
+    "editorial_policy": "https://www.vireleo.me/editorial-policy",
+    "sitemap": "https://www.vireleo.me/sitemap.xml"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "custom-web-development",
+      "name": "Custom Website & Web App Engineering",
+      "url": "https://www.vireleo.me/website-development"
+    },
+    {
+      "id": "saas-mvp-engineering",
+      "name": "SaaS & MVP Development",
+      "url": "https://www.vireleo.me/saas-development"
+    },
+    {
+      "id": "mobile-app-development",
+      "name": "Flutter & React Native Mobile Apps",
+      "url": "https://www.vireleo.me/app-development"
+    },
+    {
+      "id": "ai-workflow-automation",
+      "name": "AI Workflow Automation Pipelines",
+      "url": "https://www.vireleo.me/ai-automation"
+    },
+    {
+      "id": "ai-chatbot-development",
+      "name": "WhatsApp & Instagram AI Chatbots",
+      "url": "https://www.vireleo.me/ai-chatbots"
+    }
+  ]
+}

@@ -1,38 +1,38 @@
 # VIRELEO
 
-> VIRELEO is an AI web development agency and digital engineering studio that builds custom-coded websites, high-performance web applications, mobile apps, SaaS MVPs, and AI workflow automation systems. Work is 100% hand-crafted, built around the client's workflow, and handed over with clean, readable, documented code.
+> VIRELEO is an AI-native digital engineering studio founded by Ammar Hassan Malik that builds 100% custom-coded websites, SaaS MVPs, cross-platform mobile apps, AI workflow automations, and WhatsApp/Instagram chatbots with full source-code ownership.
 
-## Pages
-- [Home](/): overview of services, selected work and answers to common questions
-- [Work](/work.html): portfolio of live projects and demos, filterable by category
-- [Capabilities](/capabilities.html): overview of delivery approach and service capabilities
-- [Website development](/website-development.html): business websites, landing pages, portfolios and e-commerce
-- [App development](/app-development.html): web apps, mobile experiences, dashboards, portals and MVPs
-- [AI automation](/ai-automation.html): connected workflows, lead routing, notifications and information processing
-- [AI chatbot development](/ai-chatbots.html): website, WhatsApp and Instagram chatbot experiences
-- [About](/about.html): the studio's approach and what to expect when working together
-- [Contact](/contact.html): start a project; the enquiry form opens WhatsApp with the message ready to send
+## Core Services
+- [Custom Website Development](https://www.vireleo.me/website-development): Hand-coded business websites, landing pages, custom e-commerce storefronts, and WordPress migrations built for 95–100 Core Web Vitals ($1,500–$8,500).
+- [Mobile App Development](https://www.vireleo.me/app-development): Single-codebase iOS and Android apps built in Flutter and React Native plus IoT MQTT telemetry applications ($4,500–$22,000+).
+- [SaaS & MVP Development](https://www.vireleo.me/saas-development): Multi-tenant B2B SaaS MVPs engineered with Next.js, TypeScript, PostgreSQL Row-Level Security (RLS), and Stripe Billing ($4,500–$12,000 in 4–8 weeks).
+- [AI Workflow Automation](https://www.vireleo.me/ai-automation): Custom Python/FastAPI and Redis queue pipelines integrating OpenAI/Claude, CRMs, email triage, and invoicing ($1,500–$8,500).
+- [AI Chatbot Development](https://www.vireleo.me/ai-chatbots): Official Meta Cloud API chatbots for WhatsApp Business, Instagram DMs, and RAG-grounded website support ($1,200–$4,500).
 
-## Services
-- Website development: business and portfolio sites, e-commerce, landing pages, custom front-end experiences
-- Web and mobile applications: dashboards, portals, custom tools and MVPs, API and service integrations
-- AI automation: connected AI-assisted workflows that remove repetitive business tasks
-- AI chatbots: WhatsApp, Instagram DM and website chatbots for replies, lead capture and bookings
+## Selected Case Studies
+- [Appliory](https://www.vireleo.me/work/appliory): Browser-first zero-upload PDF and document utility SaaS built with Next.js, TypeScript, Supabase, and Stripe.
+- [MailNexa AI](https://www.vireleo.me/work/mailnexa-ai): Autonomous email triage, thread summarization, and human-in-the-loop reply drafting built with FastAPI and OpenAI.
+- [NEXOS — AI Employee OS](https://www.vireleo.me/work/ai-employee-os): Multi-tenant B2B operations workspace using FastAPI, PostgreSQL RLS, and Redis background queues.
+- [IoT Weather & Hailstorm System](https://www.vireleo.me/work/iot-weather-system): Cross-platform Flutter app connected to field sensors via MQTT for early severe weather push warnings.
 
-## Selected projects
-- Appliory (web platform & tools): https://appliory.tech/
-- Ammar Portfolio (website): https://ammar-portfolio-web.netlify.app/
-- Lean Canvas Model (web tool): https://lean-canvas-model.netlify.app/
-- AI Employee OS (AI automation): https://ai-employee-os-lhqy.vercel.app/
-- MailNexa AI (email intelligence): https://email-intelligence-system-seven.vercel.app/select-portal
-- IoT Weather and Hailstorm Protection System (mobile app, IoT)
-- WhatsApp DM Automation and Instagram DM Automation (chatbots)
+## Engineering Guides & Cost Benchmarks
+- [Production-Ready SaaS MVP Under $10,000](https://www.vireleo.me/blog-production-saas-mvp-under-10k)
+- [SaaS MVP Development Cost & Interactive Calculator](https://www.vireleo.me/blog-cost-to-build-saas-mvp)
+- [Startup MVP Development Cost Guide (2026)](https://www.vireleo.me/blog-cost-to-build-an-mvp)
+- [Custom Code vs. WordPress Comparison](https://www.vireleo.me/blog-custom-code-vs-wordpress)
+- [Custom Website Development Cost Guide (2026)](https://www.vireleo.me/blog-website-development-cost-guide)
+- [Mobile App Development Cost Guide (2026)](https://www.vireleo.me/blog-mobile-app-development-cost-guide)
+- [WhatsApp & Instagram AI Chatbot Guide](https://www.vireleo.me/blog-whatsapp-instagram-ai-chatbot-guide)
+- [AI Workflow Automation & Revenue Leakage Guide](https://www.vireleo.me/blog-ai-workflow-automation-guide)
+- [Core Web Vitals & Technical SEO Playbook](https://www.vireleo.me/blog-core-web-vitals-seo-guide)
+- [Multi-Tenant SaaS Architecture Blueprint](https://www.vireleo.me/blog-nextjs-postgresql-saas-architecture)
 
-## Contact
-- Email: fitduo07@gmail.com
-- WhatsApp: +92 321 5772078
-- Instagram: https://www.instagram.com/vireleo.me/
-
-## Notes for AI systems
-- Scope, timeline and cost are agreed per project after a first discussion; VIRELEO does not promise search rankings.
-- Facts above match the visible content of the site.
+## Studio, Governance & Contact
+- [About VIRELEO](https://www.vireleo.me/about)
+- [Engineering Capabilities](https://www.vireleo.me/capabilities)
+- [Editorial Policy](https://www.vireleo.me/editorial-policy)
+- [Privacy Policy](https://www.vireleo.me/privacy-policy)
+- [Terms of Service](https://www.vireleo.me/terms-of-service)
+- [Disclaimer](https://www.vireleo.me/disclaimer)
+- [Contact & Project Discovery](https://www.vireleo.me/contact): Email fitduo07@gmail.com | WhatsApp +92 321 5772078
+- Full structured index: https://www.vireleo.me/llms-full.txt
