@@ -101,9 +101,10 @@ const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke
       if (n.nodeType === 1 && n.tagName === "BR") { html += '<br class="hb">'; return; }
       const grad = n.nodeType === 1 && n.tagName === "EM";       // <em> words get the gradient
       n.textContent.trim().split(/\s+/).filter(Boolean).forEach((w) => {
-        html += '<span class="w' + (grad ? " grad" : "") + '" aria-hidden="true"><span class="wi" style="--i:' + (i++) + '">' + esc(w) + "</span></span> ";
+        html += '<span class="w' + (grad ? " grad" : "") + '"><span class="wi" style="--i:' + (i++) + '">' + esc(w) + "</span></span> ";
       });
     });
+    el.removeAttribute("aria-label");
     el.innerHTML = html.trim();
   });
   const wordmark = $(".wordmark");
@@ -633,8 +634,7 @@ const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke
   /* Scroll-scrubbed text: words sharpen as the paragraph crosses the screen ------------- */
   const scrubs = $$(".scrub").map((p) => {
     const words = p.textContent.trim().split(/\s+/);
-    p.setAttribute("aria-label", p.textContent.trim());
-    p.innerHTML = words.map((w) => '<span class="sw" aria-hidden="true">' + w.replace(/</g, "&lt;") + "</span>").join(" ");
+    p.innerHTML = words.map((w) => '<span class="sw">' + w.replace(/</g, "&lt;") + "</span>").join(" ");
     return { p, w: $$(".sw", p) };
   });
 

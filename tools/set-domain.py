@@ -862,6 +862,7 @@ def build_block(file, path, ptype, crumb, title, desc):
                 'areaServed': 'Worldwide'
             }
         if ptype == 'BlogPosting':
+            page["@id"] = url + "#article"
             page["headline"] = title
             page["image"] = f"{SITE}/images/og-image.jpg"
             page["mainEntityOfPage"] = {"@type": "WebPage", "@id": url + "#webpage"}
@@ -875,6 +876,16 @@ def build_block(file, path, ptype, crumb, title, desc):
             page["publisher"] = {"@id": org_id}
             page["datePublished"] = "2026-11-01"
             page["dateModified"] = TODAY
+            graph.append({
+                "@type": "WebPage",
+                "@id": url + "#webpage",
+                "url": url,
+                "name": title,
+                "description": desc,
+                "inLanguage": "en",
+                "isPartOf": {"@id": site_id},
+                "breadcrumb": {"@id": url + "#breadcrumb"}
+            })
 
         if file == 'blog-cost-to-build-saas-mvp.html':
             graph.append({

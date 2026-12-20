@@ -3029,4 +3029,15 @@ html, body {
   }
 }
 
+/* Accessibility contrast enhancements (WCAG AA/AAA readability) */
+.section-cream .kicker,
+.blog-preview-section .kicker,
+.faq-section .kicker {
+  color: #0e7490 !important;
+}
+
+.blog-read-time {
+  color: #475467 !important;
+}
+
 /* END design-polish */
