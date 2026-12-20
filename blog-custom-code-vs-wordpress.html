@@ -47,6 +47,7 @@
   gtag('config', 'G-FQ4RGNEYY8');
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4368605380975029" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-4368605380975029">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Custom Code vs WordPress in 2026: Cost, Speed, Security &amp; SEO | VIRELEO</title>
@@ -55,7 +56,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="css/style.css?v=20261114d">
+<link rel="stylesheet" href="css/style.css?v=20261216b">
 <!--seo:start-->
 <link rel="canonical" href="https://www.vireleo.me/blog-custom-code-vs-wordpress">
 <meta property="og:url" content="https://www.vireleo.me/blog-custom-code-vs-wordpress">
@@ -285,7 +286,7 @@
           "@id": "https://www.vireleo.me/#organization"
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-13"
+        "dateModified": "2026-12-20"
       }
     ]
   }
@@ -352,8 +353,10 @@
         <li><a href="#architecture">2. Architecture: Dynamic PHP/MySQL vs. Edge Static &amp; SSR</a></li>
         <li><a href="#comparison">3. Head-to-Head Speed, Security &amp; SEO Comparison</a></li>
         <li><a href="#tco">4. 3-Year Total Cost of Ownership (TCO) Breakdown</a></li>
-        <li><a href="#when-wp">5. When WordPress Makes Sense vs. Migrating to Custom Code</a></li>
-        <li><a href="#faq">6. Frequently Asked Questions (FAQ)</a></li>
+        <li><a href="#cwv-impact">5. How Core Web Vitals &amp; DOM Size Affect Google Rankings</a></li>
+        <li><a href="#migration-checklist">6. Zero-Traffic-Loss WordPress Migration Checklist</a></li>
+        <li><a href="#when-wp">7. When WordPress Makes Sense vs. Migrating to Custom Code</a></li>
+        <li><a href="#faq">8. Frequently Asked Questions (FAQ)</a></li>
       </ul>
     </nav>
 
@@ -442,6 +445,24 @@
       </table>
     </div>
 
+    <h2 id="cwv-impact">How Core Web Vitals &amp; DOM Size Affect Google Rankings and Ad Revenue</h2>
+    <p>Page builders like Elementor, Divi, and WPBakery wrap every heading, button, and spacing column inside 6 to 10 nested <code>&lt;div&gt;</code> layers and inject sitewide stylesheets even on pages that do not use sliders or popups. On mid-range Android smartphones over 4G networks, parsing 1.5MB+ of unused plugin CSS and JavaScript pushes <strong>Largest Contentful Paint (LCP)</strong> above 3.5 seconds and degrades <strong>Interaction to Next Paint (INP)</strong>.</p>
+    <p>When visitors bounce before the hero finishes painting, two metrics drop together: organic search engagement signals and lead conversion rates. With handcrafted HTML/CSS or modular Next.js routes:</p>
+    <ul>
+      <li><strong>LCP Under 1.0 Second:</strong> Pre-rendered edge HTML arrives in a single round-trip with critical typography and hero assets prioritized cleanly.</li>
+      <li><strong>Zero Cumulative Layout Shift (CLS = 0.00):</strong> Every image carries explicit <code>width</code> and <code>height</code> attributes and fixed container geometry so buttons never jump mid-tap.</li>
+      <li><strong>Minimal Main-Thread Blocking:</strong> Only interactive behaviors actually needed on that route ship client JavaScript—keeping INP well below Google's 200ms threshold.</li>
+    </ul>
+
+    <h2 id="migration-checklist">Zero-Traffic-Loss WordPress-to-Custom-Code Migration Checklist</h2>
+    <p>Replacing a bloated WordPress site should raise search visibility rather than resetting your indexed authority. Before switching DNS to a custom build, verify every technical step below:</p>
+    <ol>
+      <li><strong>Export All Indexed URLs First:</strong> Pull every active post, category, and landing page URL from Google Search Console and your existing XML sitemap.</li>
+      <li><strong>Map Exact 301 Redirects:</strong> Where legacy slugs (such as <code>/services-2/</code> or <code>/category/news/</code>) change to cleaner paths, configure permanent HTTP 301 redirects at the edge CDN config (<code>vercel.json</code> or Cloudflare Rules) rather than client-side JavaScript redirects.</li>
+      <li><strong>Preserve &amp; Upgrade Semantic Metadata:</strong> Retain winning H1 phrasing and meta titles while replacing conflicting Yoast/RankMath plugin fragments with clean, validated JSON-LD structured data.</li>
+      <li><strong>Audit Internal Links &amp; Trailing Slashes:</strong> Standardize canonical URLs (either clean extensionless URLs or consistent trailing slashes) so Google never crawls duplicate versions of the same page.</li>
+    </ol>
+
     <h2 id="when-wp">When WordPress Still Makes Sense (and How to Migrate Safely)</h2>
     <p>WordPress remains practical if a non-technical newsroom publishes 10+ articles daily and relies strictly on WordPress editorial workflows. Even then, pairing a lightweight headless CMS (Sanity, Strapi, or Contentful) with a custom Next.js frontend gives editorial teams an intuitive dashboard without sacrificing speed or security.</p>
     <p><strong>Migrating off WordPress without losing SEO rankings:</strong> Keep every high-performing URL slug identical (or configure permanent 301 redirects), preserve or upgrade page titles, H1s, and structured JSON-LD schema, and transfer clean canonical tags from day one.</p>
@@ -499,7 +520,7 @@
       </div>
     </div>
     <div class="wordmark" aria-hidden="true" data-brand>VIRELEO</div>
-    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
+    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/terms-of-service" style="color:inherit;opacity:.7;">Terms of Service</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/disclaimer" style="color:inherit;opacity:.7;">Disclaimer</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
   </div>
 </footer>
 <a href="https://wa.me/923215772078" class="wa" data-wa target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" role="img"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.95L0 24l6.27-1.64a11.9 11.9 0 0 0 5.8 1.48h.01C18.66 23.84 24 18.5 24 11.92c0-3.18-1.24-6.17-3.48-8.44ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.83 9.83 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89a9.82 9.82 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.92 9.88Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span class="wa-tip" data-wa-text>+92 321 5772078</span></a>
@@ -507,7 +528,7 @@
 
 <!-- Cookie Consent Banner -->
 <div id="cc-banner" role="dialog" aria-label="Cookie consent" aria-live="polite" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#0c1222;color:#fff;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;border-top:1px solid rgba(255,255,255,.12);font-family:Inter,sans-serif;font-size:.88rem;line-height:1.5">
-  <p style="margin:0;flex:1;min-width:200px">We use cookies for analytics and personalised ads (Google AdSense). <a href="/privacy-policy" style="color:#1fc6d6;text-decoration:underline">Privacy Policy</a></p>
+  <p style="margin:0;flex:1;min-width:200px">We use cookies for analytics and personalised ads (Google AdSense). <a href="/privacy-policy" style="color:#1fc6d6;text-decoration:underline">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/terms-of-service" style="color:inherit;opacity:.7;">Terms of Service</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/disclaimer" style="color:inherit;opacity:.7;">Disclaimer</a></p>
   <div style="display:flex;gap:10px;flex-shrink:0">
     <button id="cc-deny"   style="padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;cursor:pointer;font-size:.85rem">Decline</button>
     <button id="cc-accept" style="padding:9px 20px;border-radius:999px;border:none;background:linear-gradient(90deg,#1fc6d6,#477bff);color:#fff;cursor:pointer;font-size:.85rem;font-weight:600">Accept all</button>

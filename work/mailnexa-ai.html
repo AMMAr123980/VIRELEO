@@ -13,6 +13,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ4RGNEYY8"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FQ4RGNEYY8');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4368605380975029" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-4368605380975029">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MailNexa AI Case Study — Autonomous Email Intelligence System | VIRELEO</title>
@@ -29,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/css/style.css?v=20261114d">
+<link rel="stylesheet" href="/css/style.css?v=20261216b">
 <!--seo:start-->
 <link rel="canonical" href="https://www.vireleo.me/work/mailnexa-ai">
 <meta property="og:url" content="https://www.vireleo.me/work/mailnexa-ai">
@@ -292,7 +293,18 @@
       <li><strong>Technology Stack:</strong> Next.js UI, Python / FastAPI, OpenAI API, Vector Search, SendGrid API, Supabase Auth.</li>
     </ul>
 
-    <h2>5. Engineering Delivery &amp; Practical Takeaways</h2>
+    <h2>5. Grounded Classification &amp; Hallucination Safeguards</h2>
+    <p>Deploying generative AI directly inside corporate email introduces a real operational risk: an unguarded language model might invent refund terms, quote outdated pricing, or misclassify a time-sensitive legal notice. MailNexa AI enforces three deterministic engineering guardrails before any draft surfaces to an operator:</p>
+    <ul>
+      <li><strong>Strict Pydantic Output Schemas:</strong> Every model classification call must validate against strict JSON enums (`urgency_level`, `intent_category`, `requires_escalation`, `confidence_score`). Malformed or low-confidence responses trigger safe fallback tagging rather than dropping the email.</li>
+      <li><strong>Scoped Retrieval Grounding:</strong> Reply drafting prompts receive only verified snippets retrieved from the team's approved knowledge base plus the last five messages of that exact thread, reducing token overhead and keeping tone factual.</li>
+      <li><strong>Zero Unapproved Auto-Send by Default:</strong> High-impact categories (billing disputes, enterprise contract negotiations, custom scoping inquiries) are strictly staged as reviewable drafts until a human operator clicks send.</li>
+    </ul>
+
+    <h2>6. Data Privacy, OAuth Isolation &amp; Performance</h2>
+    <p>Inbox integrations require transparent security architecture. MailNexa AI uses least-privilege OAuth scopes, encrypts refresh tokens at rest, and processes webhooks idempotently using message-ID deduplication so network retries never create duplicate AI drafts or double notifications.</p>
+
+    <h2>7. Engineering Delivery &amp; Practical Takeaways</h2>
     <p>Built with strict OAuth scope isolation, encrypted token storage, and deterministic JSON classification schemas to prevent hallucinated tags. Read our full technical breakdown in the <a href="/blog-ai-workflow-automation-guide">AI Workflow Automation Guide</a> or explore our <a href="/ai-automation">AI Automation Services</a>.</p>
 
     <div class="article-cta-box">
@@ -312,7 +324,7 @@
       <div class="footer-col"><h3>Contact</h3><a href="mailto:fitduo07@gmail.com" data-mail class="fc-item"><span data-mail-text>fitduo07@gmail.com</span></a><a href="https://wa.me/923215772078" data-wa target="_blank" rel="noopener" class="fc-item"><span data-wa-text>+92 321 5772078</span></a></div>
     </div>
     <div class="wordmark" aria-hidden="true" data-brand>VIRELEO</div>
-    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
+    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/terms-of-service" style="color:inherit;opacity:.7;">Terms of Service</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/disclaimer" style="color:inherit;opacity:.7;">Disclaimer</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
   </div>
 </footer>
 <script src="/js/script.js?v=20261102" defer></script>

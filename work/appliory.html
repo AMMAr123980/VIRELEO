@@ -13,6 +13,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ4RGNEYY8"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FQ4RGNEYY8');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4368605380975029" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-4368605380975029">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Appliory Case Study — Browser-First SaaS Document &amp; PDF Platform | VIRELEO</title>
@@ -29,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/css/style.css?v=20261114d">
+<link rel="stylesheet" href="/css/style.css?v=20261216b">
 <!--seo:start-->
 <link rel="canonical" href="https://www.vireleo.me/work/appliory">
 <meta property="og:url" content="https://www.vireleo.me/work/appliory">
@@ -292,7 +293,19 @@
       <li><strong>Technology Stack:</strong> Next.js 15, TypeScript, Tailwind CSS, Supabase, Stripe API, Vercel Edge CDN.</li>
     </ul>
 
-    <h2>5. Engineering Delivery Process &amp; Outcomes</h2>
+    <h2>5. Engineering Trade-Offs: Client-Side WebAssembly vs. Cloud Worker Queues</h2>
+    <p>Most document SaaS startups make an expensive early mistake: uploading every user file to cloud object storage (S3/R2), queueing a Node.js or Python worker container, running ImageMagick/Ghostscript server-side, and streaming the processed file back. That pipeline introduces three problems simultaneously: high egress bandwidth fees, cold-start latency for users on mobile connections, and compliance liability from temporarily storing sensitive contracts, resumes, and IDs.</p>
+    <p>For Appliory, VIRELEO chose a browser-native processing pipeline:</p>
+    <ul>
+      <li><strong>Strict Memory Cleanup:</strong> Large multi-page PDF buffers are decoded lazily page-by-page using Canvas and TypedArrays, releasing object URLs immediately after export so mobile browsers never crash on memory limits.</li>
+      <li><strong>Predictable Cloud Unit Economics:</strong> Because compute happens on the visitor's own CPU/GPU, serving 10,000 daily document transformations costs virtually the same static edge bandwidth as serving a single landing page.</li>
+      <li><strong>Modular Tool Registry:</strong> Every utility (PDF dark-mode reader, document inspector, image format optimizer, metadata cleaner) is registered via a shared TypeScript tool contract, making new utilities quick to ship without duplicating UI boilerplate.</li>
+    </ul>
+
+    <h2>6. Security, Privacy &amp; Core Web Vitals Optimization</h2>
+    <p>Utility platforms live or die by organic search visibility and user trust. We audited every route against Core Web Vitals targets—keeping Third-Party JavaScript out of the critical rendering path, lazy-loading heavy PDF canvas libraries only after file selection, and enforcing strict Content Security Policy headers so client-side file buffers stay completely isolated from external scripts.</p>
+
+    <h2>7. Engineering Delivery Process &amp; Outcomes</h2>
     <p>VIRELEO executed the build across four weekly sprints: architecture blueprint and tool UX wireframes (Week 1), client-side document engine and contrast/image processors (Weeks 2–3), and Stripe/Supabase integration plus cross-browser QA testing (Week 4). The client received full GitHub repository ownership, clean TypeScript interfaces, and zero-maintenance edge deployment.</p>
     <p>Explore how similar browser SaaS MVPs are scoped and priced in our <a href="/blog-production-saas-mvp-under-10k">SaaS MVP Under $10,000 guide</a> or browse <a href="/saas-development">SaaS &amp; MVP Development Services</a>.</p>
 
@@ -313,7 +326,7 @@
       <div class="footer-col"><h3>Contact</h3><a href="mailto:fitduo07@gmail.com" data-mail class="fc-item"><span data-mail-text>fitduo07@gmail.com</span></a><a href="https://wa.me/923215772078" data-wa target="_blank" rel="noopener" class="fc-item"><span data-wa-text>+92 321 5772078</span></a></div>
     </div>
     <div class="wordmark" aria-hidden="true" data-brand>VIRELEO</div>
-    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
+    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/terms-of-service" style="color:inherit;opacity:.7;">Terms of Service</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/disclaimer" style="color:inherit;opacity:.7;">Disclaimer</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
   </div>
 </footer>
 <script src="/js/script.js?v=20261102" defer></script>

@@ -39,6 +39,10 @@ PAGES = [  # file, path, schema type, breadcrumb name, priority, changefreq
     ('blog-custom-code-vs-wordpress.html', '/blog-custom-code-vs-wordpress', 'BlogPosting', 'Custom Code vs WordPress', '0.85', 'monthly'),
     ('blog-whatsapp-instagram-ai-chatbot-guide.html', '/blog-whatsapp-instagram-ai-chatbot-guide', 'BlogPosting', 'WhatsApp & Instagram AI Bots', '0.85', 'monthly'),
     ('blog-ai-workflow-automation-guide.html', '/blog-ai-workflow-automation-guide', 'BlogPosting', 'AI Workflow Automation', '0.85', 'monthly'),
+    ('blog-website-development-cost-guide.html', '/blog-website-development-cost-guide', 'BlogPosting', 'Website Development Cost', '0.85', 'monthly'),
+    ('blog-mobile-app-development-cost-guide.html', '/blog-mobile-app-development-cost-guide', 'BlogPosting', 'Mobile App Development Cost', '0.85', 'monthly'),
+    ('blog-core-web-vitals-seo-guide.html', '/blog-core-web-vitals-seo-guide', 'BlogPosting', 'Core Web Vitals & Technical SEO', '0.85', 'monthly'),
+    ('blog-nextjs-postgresql-saas-architecture.html', '/blog-nextjs-postgresql-saas-architecture', 'BlogPosting', 'Multi-Tenant SaaS Architecture', '0.85', 'monthly'),
     ('work/appliory.html', '/work/appliory', 'WebPage', 'Appliory Case Study', '0.8', 'monthly'),
     ('work/mailnexa-ai.html', '/work/mailnexa-ai', 'WebPage', 'MailNexa AI Case Study', '0.8', 'monthly'),
     ('work/ai-employee-os.html', '/work/ai-employee-os', 'WebPage', 'NEXOS AI Employee OS Case Study', '0.8', 'monthly'),
@@ -46,6 +50,8 @@ PAGES = [  # file, path, schema type, breadcrumb name, priority, changefreq
     ('contact.html', '/contact', 'ContactPage', 'Contact', '0.8', 'monthly'),
     ('thank-you.html', '/thank-you', 'WebPage', 'Thank You', '0.3', 'yearly'),
     ('privacy-policy.html', '/privacy-policy', 'WebPage', 'Privacy Policy', '0.5', 'yearly'),
+    ('terms-of-service.html', '/terms-of-service', 'WebPage', 'Terms of Service', '0.5', 'yearly'),
+    ('disclaimer.html', '/disclaimer', 'WebPage', 'Disclaimer', '0.5', 'yearly'),
 ]
 
 SERVICES = [
@@ -411,7 +417,7 @@ def build_block(file, path, ptype, crumb, title, desc):
                 "@type": "ItemList",
                 "@id": f"{SITE}/blog#itemlist",
                 "name": "Featured Playbooks",
-                "numberOfItems": 6,
+                "numberOfItems": 10,
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": [
                     {
@@ -449,6 +455,30 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "position": 6,
                         "name": "AI Workflow Automation: How Small Businesses Save 20+ Hours Every Week",
                         "url": f"{SITE}/blog-ai-workflow-automation-guide"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 7,
+                        "name": "Custom Website Development Cost in 2026: Pricing, Scope & ROI",
+                        "url": f"{SITE}/blog-website-development-cost-guide"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 8,
+                        "name": "Mobile App Development Cost in 2026: Flutter vs. React Native vs. Native",
+                        "url": f"{SITE}/blog-mobile-app-development-cost-guide"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 9,
+                        "name": "Core Web Vitals & Technical SEO Playbook: Engineering Sub-Second Sites",
+                        "url": f"{SITE}/blog-core-web-vitals-seo-guide"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 10,
+                        "name": "Multi-Tenant SaaS Architecture: Next.js, PostgreSQL RLS & Stripe Webhooks",
+                        "url": f"{SITE}/blog-nextjs-postgresql-saas-architecture"
                     }
                 ]
             }
@@ -1068,6 +1098,102 @@ def build_block(file, path, ptype, crumb, title, desc):
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Most custom-coded marketing websites built by VIRELEO range between $1,500 and $4,500 and launch within 1 to 3 weeks with full source-code ownership."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-website-development-cost-guide.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Why do agency website quotes range from $500 to $25,000?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Low quotes typically deploy generic pre-made themes with plugin bloat, whereas large agency quotes bake in sales and management overhead. Lean custom engineering studios deliver bespoke builds between $1,500 and $6,000 directly from senior engineers."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How long does it take to design and launch a custom website?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A focused 5–10 page custom business website typically launches in 1 to 2 weeks, while headless CMS migrations or custom e-commerce storefronts require 3 to 5 weeks."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-mobile-app-development-cost-guide.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Is Flutter or React Native cheaper to build in 2026?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Both Flutter and React Native reduce mobile app development cost by roughly 35–45% compared to separate native Swift and Kotlin apps by sharing one codebase across iOS and Android."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does a cross-platform mobile app MVP cost?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "In 2026, a production-ready Flutter or React Native mobile MVP typically costs between $5,500 and $14,000 depending on backend APIs, payments, and hardware telemetry requirements."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-core-web-vitals-seo-guide.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What are Google's Core Web Vitals thresholds?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Good Core Web Vitals require Largest Contentful Paint (LCP) under 2.5 seconds, Interaction to Next Paint (INP) under 200 milliseconds, and Cumulative Layout Shift (CLS) under 0.10."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Should URLs end in .html or use extensionless clean paths?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Either works as long as internal links, self-referencing canonical tags, structured data, and sitemaps use one consistent URL pattern without redirect chains."
+                        }
+                    }
+                ]
+            })
+
+        if file == 'blog-nextjs-postgresql-saas-architecture.html':
+            graph.append({
+                "@type": "FAQPage",
+                "@id": url + '#faq',
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Should a SaaS MVP start with microservices or a modular monolith?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Start with a modular monolith such as Next.js TypeScript backed by PostgreSQL so you ship faster without microservice deployment overhead."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Why use PostgreSQL Row-Level Security for multi-tenant SaaS?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Row-Level Security enforces tenant isolation inside the PostgreSQL database engine itself, preventing accidental cross-organization data leaks."
                         }
                     }
                 ]

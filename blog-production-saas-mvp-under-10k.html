@@ -44,6 +44,7 @@
   gtag('config', 'G-FQ4RGNEYY8');
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4368605380975029" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-4368605380975029">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Production-Ready SaaS MVP Under $10,000: Scope, Architecture &amp; Agencies | VIRELEO</title>
@@ -60,7 +61,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/css/style.css?v=20261114d">
+<link rel="stylesheet" href="/css/style.css?v=20261216b">
 <style>
 .table-highlight {
   background: #f0fdf4 !important;
@@ -297,7 +298,7 @@
           "@id": "https://www.vireleo.me/#organization"
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-13"
+        "dateModified": "2026-12-20"
       }
     ]
   }
@@ -364,8 +365,10 @@
         <li><a href="#what-you-get">2. What a Sub-$10k Production SaaS MVP Includes</a></li>
         <li><a href="#packages">3. Fixed-Price SaaS MVP Packages ($4,500 – $9,500)</a></li>
         <li><a href="#tech-stack">4. The Exact Tech Stack That Keeps Costs Lean</a></li>
-        <li><a href="#real-examples">5. Real Sub-$10k Builds: Appliory &amp; NEXOS</a></li>
-        <li><a href="#faq">6. Frequently Asked Questions (FAQ)</a></li>
+        <li><a href="#scope-rules">5. Scope Guardrails: How to Cut 50% Waste Without Cutting Quality</a></li>
+        <li><a href="#sprint-plan">6. Week-by-Week 5-Week Delivery Blueprint</a></li>
+        <li><a href="#real-examples">7. Real Sub-$10k Builds: Appliory &amp; NEXOS</a></li>
+        <li><a href="#faq">8. Frequently Asked Questions (FAQ)</a></li>
       </ul>
     </nav>
 
@@ -414,6 +417,55 @@
 
     <h2 id="tech-stack">Why This Tech Stack Beats Expensive Enterprise Agencies</h2>
     <p>Traditional US, Canadian, and European agencies charge $30,000 to $75,000 because you pay for account managers, sales directors, and slow microservices boilerplate. By engineering directly with <strong>Next.js (TypeScript)</strong>, <strong>Tailwind CSS</strong>, <strong>PostgreSQL / Supabase</strong>, and <strong>FastAPI</strong> for heavy AI/data pipelines, we eliminate weeks of setup waste while keeping code clean for future Series A engineering hires.</p>
+    <p>Every component in a lean TypeScript + PostgreSQL stack solves a specific day-one bottleneck without adding maintenance tax:</p>
+    <ul>
+      <li><strong>PostgreSQL Row-Level Security (RLS):</strong> Enforces tenant boundaries right inside the database engine rather than relying solely on fragile API controller filters.</li>
+      <li><strong>Managed Stripe Billing &amp; Customer Portal:</strong> Replaces months of invoice PDF rendering, tax calculation, card-retry logic, and cancellation screens with battle-tested webhooks.</li>
+      <li><strong>Server-Rendered App Router + Edge Caching:</strong> Delivers authenticated dashboards alongside fast public marketing pages inside a single repository—cutting DevOps complexity in half.</li>
+    </ul>
+
+    <h2 id="scope-rules">Scope Guardrails: How to Cut 50% Waste Without Cutting Code Quality</h2>
+    <p>Staying comfortably under $10,000 is rarely about paying engineers less per hour—it is about ruthless elimination of premature infrastructure. During Week 1 discovery, VIRELEO filters every requested feature through three production tests:</p>
+    <ol>
+      <li><strong>Build One Core Value Loop First:</strong> If your platform helps logistics teams quote freight shipments, ship auth, workspace creation, rate lookup, quote PDF export, and Stripe subscription checkout first. Push custom report builders and dark-mode theme editors to Phase 2 after real user feedback.</li>
+      <li><strong>Defer Native Mobile Wrappers Until PMF:</strong> A responsive web application with mobile-friendly touch targets works immediately across iOS, Android, and desktop via a single URL—avoiding App Store review delays and dual native builds while testing market demand.</li>
+      <li><strong>Avoid Microservices &amp; Kubernetes on Day One:</strong> A clean modular monolith on Vercel + managed PostgreSQL handles tens of thousands of monthly active users with zero container orchestration overhead.</li>
+    </ol>
+
+    <h2 id="sprint-plan">Week-by-Week 5-Week Delivery Blueprint</h2>
+    <div class="comparison-table-wrap">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Sprint Phase</th>
+            <th>Engineering Milestones</th>
+            <th>Founder Verification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Week 1</strong></td>
+            <td>PostgreSQL entity schema, RLS tenant model, OAuth login, clickable layout wireframes</td>
+            <td>Staging URL live with working auth &amp; DB schema walkthrough</td>
+          </tr>
+          <tr>
+            <td><strong>Weeks 2 – 3</strong></td>
+            <td>Core product workflow, CRUD APIs, background workers/AI prompts, responsive dashboard UI</td>
+            <td>Interactive end-to-end demo of the main revenue workflow</td>
+          </tr>
+          <tr>
+            <td><strong>Week 4</strong></td>
+            <td>Stripe Checkout, subscription gating, customer billing portal, transactional emails (Resend)</td>
+            <td>Live test-mode checkout, webhook upgrade &amp; cancellation tests</td>
+          </tr>
+          <tr>
+            <td><strong>Week 5</strong></td>
+            <td>Security audit, Core Web Vitals tuning, mobile QA, production deployment &amp; GitHub transfer</td>
+            <td>Custom domain launch &amp; 100% repository/cloud ownership handover</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <h2 id="real-examples">Verified Sub-$10k Builds Engineered by VIRELEO</h2>
     <p>Instead of hypothetical estimates, explore real software products built by VIRELEO that demonstrate clean architecture and fast execution:</p>
@@ -476,7 +528,7 @@
       </div>
     </div>
     <div class="wordmark" aria-hidden="true" data-brand>VIRELEO</div>
-    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
+    <div class="footer-base"><p>&copy; <span data-year>2026</span> <span data-brand>VIRELEO</span>. All rights reserved.</p><p><a href="/privacy-policy" style="color:inherit;opacity:.7;">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/terms-of-service" style="color:inherit;opacity:.7;">Terms of Service</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/disclaimer" style="color:inherit;opacity:.7;">Disclaimer</a>&nbsp;&nbsp;·&nbsp;&nbsp;Custom-coded. Built to be owned.</p></div>
   </div>
 </footer>
 <a href="https://wa.me/923215772078" class="wa" data-wa target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" role="img"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.95L0 24l6.27-1.64a11.9 11.9 0 0 0 5.8 1.48h.01C18.66 23.84 24 18.5 24 11.92c0-3.18-1.24-6.17-3.48-8.44ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.83 9.83 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89a9.82 9.82 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.92 9.88Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span class="wa-tip" data-wa-text>+92 321 5772078</span></a>
