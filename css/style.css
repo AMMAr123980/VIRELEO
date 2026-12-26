@@ -1685,8 +1685,10 @@ button, input, select, textarea { max-width: 100%; }
 .svc-card-body { background: #fff; text-align: left; padding: 22px 22px 0; display: flex; flex-direction: column; }
 .svc-card-body::before { display: none; }
 .svc-card .label { color: #2b4799; margin-bottom: 8px; }
-.svc-card h3 { font-size: 1.35rem; margin: 0; }
-.svc-card p { margin-top: 8px; color: #334155; }
+.svc-card h3, .svc-card .card-h3 { display: block; font-family: var(--font-head); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; font-size: 1.35rem; margin: 0; color: var(--ink, #0f1630); }
+.svc-card p, .svc-card .card-p { display: block; margin-top: 8px; margin-bottom: 16px; color: #334155; }
+.blog-card .card-h3 { display: block; font-family: var(--font-head); font-weight: 600; line-height: 1.25; font-size: 1.25rem; color: #0f172a; margin: 0 0 12px; }
+.blog-card .card-p { display: block; color: #334155; margin: 0 0 18px; font-size: .95rem; line-height: 1.6; }
 .svc-foot { margin-top: auto; padding: 12px 0 16px; border-top: 1px solid rgba(31,41,65,.12); display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-inline: 22px; }
 .svc-foot .label { margin: 0; font-size: .68rem; color: #3f4b5e; }
 .svc-foot .arrow-link { color: var(--ink, #0f1630); display: inline-flex; gap: 6px; align-items: center; }

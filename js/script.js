@@ -374,7 +374,7 @@ const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke
   if (stage) {
     const rail = $("#capsRail");
     let c = 0;
-    rail.innerHTML = CAPABILITIES.map((x, n) => '<button type="button" role="tab" aria-selected="false" aria-label="Point ' + (n + 1) + '"><b>0' + (n + 1) + "</b><span>" + esc(x.k) + "</span></button>").join("");
+    rail.innerHTML = CAPABILITIES.map((x, n) => '<button type="button" role="tab" aria-selected="false"><b>0' + (n + 1) + "</b><span>" + esc(x.k) + "</span></button>").join("");
     const inner = $(".caps-inner");
     const ghost = document.createElement("div"); ghost.className = "caps-ghost"; ghost.setAttribute("aria-hidden", "true"); inner.appendChild(ghost);
     const eyebrow = document.createElement("p"); eyebrow.className = "caps-eyebrow"; stage.insertBefore(eyebrow, stage.firstChild);
