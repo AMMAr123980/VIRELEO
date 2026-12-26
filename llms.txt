@@ -4,7 +4,7 @@
 
 ## Core Services
 - [Custom Website Development](https://www.vireleo.me/website-development): Hand-coded business websites, landing pages, custom e-commerce storefronts, and WordPress migrations built for 95–100 Core Web Vitals ($1,500–$8,500).
-- [Mobile App Development](https://www.vireleo.me/app-development): Single-codebase iOS and Android apps built in Flutter and React Native plus IoT MQTT telemetry applications ($4,500–$22,000+).
+- [Mobile App Development](https://www.vireleo.me/app-development): Single-codebase iOS and Android apps built in Flutter and React Native ($5,500–$14,500), native Kotlin/Swift apps ($9,500–$22,000+), IoT MQTT telemetry applications, and ongoing app maintenance ($250–$900/month).
 - [SaaS & MVP Development](https://www.vireleo.me/saas-development): Multi-tenant B2B SaaS MVPs engineered with Next.js, TypeScript, PostgreSQL Row-Level Security (RLS), and Stripe Billing ($4,500–$12,000 in 4–8 weeks).
 - [AI Workflow Automation](https://www.vireleo.me/ai-automation): Custom Python/FastAPI and Redis queue pipelines integrating OpenAI/Claude, CRMs, email triage, and invoicing ($1,500–$8,500).
 - [AI Chatbot Development](https://www.vireleo.me/ai-chatbots): Official Meta Cloud API chatbots for WhatsApp Business, Instagram DMs, and RAG-grounded website support ($1,200–$4,500).

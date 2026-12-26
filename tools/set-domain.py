@@ -1195,6 +1195,22 @@ def build_block(file, path, ptype, crumb, title, desc):
                             "@type": "Answer",
                             "text": "In 2026, a production-ready Flutter or React Native mobile MVP typically costs between $5,500 and $14,000 depending on backend APIs, payments, and hardware telemetry requirements."
                         }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much is React Native app maintenance cost per year?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "React Native app maintenance averages $250 to $900 per month ($3,000–$9,000 per year), covering annual iOS and Android OS SDK upgrades, Expo/native dependency updates, push certificates, crash monitoring, and backend hosting."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does a native Android or iOS app cost vs. cross-platform?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A single-platform native Kotlin or Swift app starts around $9,500–$18,000, while building separate iOS and Android native apps costs $18,000–$35,000+ compared to $5,500–$14,000 for Flutter or React Native."
+                        }
                     }
                 ]
             })

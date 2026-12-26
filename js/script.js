@@ -316,9 +316,14 @@ const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke
     app: () => '<div class="mk-phone"><div class="sun"></div><div class="temp">24°</div><span class="bub"></span><span class="bub out short"></span><div class="alert">Hail warning</div></div>',
     automation: () => '<div class="mk-flow"><span class="node"></span><i class="link"></i><span class="node"></span><i class="link"></i><span class="node"></span></div>'
   };
+  const shotSrcset = (shot) => {
+    if (!shot || !shot.endsWith(".webp")) return "";
+    const s640 = shot.replace(".webp", "-640.webp");
+    return ' srcset="' + esc(s640) + ' 640w, ' + esc(shot) + ' 1200w" sizes="(max-width: 760px) 92vw, 380px"';
+  };
   const thumb = (p) =>
     '<div class="thumb" data-cat="' + p.cat + '">' + mock[p.cat](p) +
-    (p.shot ? '<img src="' + esc(p.shot) + '" alt="' + esc(p.title) + ' preview" loading="lazy" width="1200" height="900" decoding="async" onerror="this.remove()">' : "") + "</div>";
+    (p.shot ? '<img src="' + esc(p.shot) + '"' + shotSrcset(p.shot) + ' alt="' + esc(p.title) + ' preview" loading="lazy" width="1200" height="900" decoding="async" onerror="this.remove()">' : "") + "</div>";
   const card = (p, i) =>
     '<article class="card" data-reveal style="--d:' + (i % 2) * 110 + '">' + thumb(p) +
     "<h3>" + esc(p.title) + "</h3><p>" + esc(p.desc) + "</p>" +
