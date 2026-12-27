@@ -107,7 +107,8 @@ org = {
         "url": f"{SITE}/about",
         "sameAs": [
             "https://www.linkedin.com/in/vireleo-806625322/",
-            "https://www.instagram.com/vireleo.me/"
+            "https://www.instagram.com/vireleo.me/",
+            "https://github.com/AMMAr123980"
         ]
     },
     "address": {
@@ -128,7 +129,9 @@ org = {
         "https://www.google.com/maps?cid=3432164276629527048",
         "https://g.page/r/CQjaSac5f6EvEAI/",
         "https://www.instagram.com/vireleo.me/",
-        "https://www.linkedin.com/in/vireleo-806625322/"
+        "https://www.linkedin.com/in/vireleo-806625322/",
+        "https://github.com/AMMAr123980",
+        "https://github.com/AMMAr123980/VIRELEO"
     ],
     "hasOfferCatalog": {
         "@type": "OfferCatalog",

@@ -1,45 +1,58 @@
-# VIRELEO — AI-Native Web Development & Digital Engineering Studio
+# VIRELEO — Custom Web, Mobile App, SaaS MVP & AI Automation Studio
 
 [![Website](https://img.shields.io/badge/Website-vireleo.me-1fc6d6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.vireleo.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-VIRELEO-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vireleo-806625322/)
 [![Instagram](https://img.shields.io/badge/Instagram-@vireleo.me-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vireleo.me/)
+[![GitHub](https://img.shields.io/badge/GitHub-AMMAr123980-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AMMAr123980)
 
-**[VIRELEO](https://www.vireleo.me/)** is a modern digital engineering studio specializing in hand-crafted, high-performance websites, custom web applications, SaaS MVPs, and intelligent AI automation systems. 
+**[VIRELEO](https://www.vireleo.me/)** is a digital engineering studio led by **Ammar Hassan Malik**, specializing in custom-coded websites, SaaS MVPs, cross-platform mobile apps (Flutter & React Native), AI workflow automation, and WhatsApp/Instagram AI chatbots.
 
-Every solution is 100% custom-coded — zero drag-and-drop page builders, zero bloated WordPress plugins, and complete source code ownership.
-
----
-
-## 🌐 Official Links & Core Services
-
-- 🚀 **Official Studio Website:** [https://www.vireleo.me/](https://www.vireleo.me/)
-- 💻 **Custom Web Development:** [https://www.vireleo.me/website-development.html](https://www.vireleo.me/website-development.html)
-- 📱 **Mobile & Web App Development:** [https://www.vireleo.me/app-development.html](https://www.vireleo.me/app-development.html)
-- ⚡ **AI Workflow Automation:** [https://www.vireleo.me/ai-automation.html](https://www.vireleo.me/ai-automation.html)
-- 🤖 **AI Chatbots & Messaging Automation:** [https://www.vireleo.me/ai-chatbots.html](https://www.vireleo.me/ai-chatbots.html)
-- 📂 **Featured Work & Portfolio:** [https://www.vireleo.me/work.html](https://www.vireleo.me/work.html)
-- 🎯 **Engineering Capabilities:** [https://www.vireleo.me/capabilities.html](https://www.vireleo.me/capabilities.html)
-- 📖 **Insights & Engineering Guides:** [https://www.vireleo.me/blog.html](https://www.vireleo.me/blog.html)
-- 📬 **Start a Project / Contact:** [https://www.vireleo.me/contact.html](https://www.vireleo.me/contact.html)
+Every build is 100% custom-coded — zero drag-and-drop page builders, zero WordPress plugin bloat, and full GitHub codebase & IP ownership.
 
 ---
 
-## 🛠️ Featured Live Products & Case Studies
+## Core Services & 2026 Engineering Scope
 
-1. **[Appliory](https://appliory.tech/)** — Free online suite of browser-based document checkers, PDF tools, and secure media utilities.
-2. **[AI Employee OS](https://ai-employee-os-lhqy.vercel.app/)** — Autonomous AI workspace automating repetitive operational tasks and CRM updates.
-3. **[MailNexa AI](https://email-intelligence-system-seven.vercel.app/select-portal)** — Intelligent inbox copilot sorting, summarizing, and prioritizing business correspondence.
-4. **[Lean Canvas Model](https://lean-canvas-model.netlify.app/)** — Interactive business model planning tool for startup founders.
-5. **[IoT Weather & Hailstorm Protection System](https://www.vireleo.me/app-development.html)** — IoT sensor-connected mobile tracking and early warning system.
-6. **[WhatsApp & Instagram AI Chatbots](https://www.vireleo.me/ai-chatbots.html)** — Official Meta Cloud API 24/7 lead capture and booking agents.
+- **[Custom Website Development](https://www.vireleo.me/website-development)** — Semantic HTML5/CSS, Next.js, headless CMS, and Core Web Vitals optimization (`$1,500 – $8,500`)
+- **[Mobile App Development](https://www.vireleo.me/app-development)** — Cross-platform Flutter & React Native apps, native Swift/Kotlin, IoT telemetry, and ongoing maintenance (`$5,500 – $18,000+`)
+- **[SaaS & MVP Development](https://www.vireleo.me/saas-development)** — Multi-tenant Next.js 15, PostgreSQL Row-Level Security (RLS), and Stripe Billing launched in 4–8 weeks (`$4,500 – $12,000`)
+- **[AI Workflow Automation](https://www.vireleo.me/ai-automation)** — Custom Python/FastAPI and LLM pipelines for CRM sync, email triage, and document parsing (`$1,500 – $11,000+`)
+- **[AI Chatbot Development](https://www.vireleo.me/ai-chatbots)** — Official Meta Cloud API chatbots for WhatsApp Business, Instagram DMs, and RAG website support (`$1,200 – $4,500`)
 
 ---
 
-## 📩 Contact & Consultation
+## Featured Case Studies & Live Products
 
-- **Website:** [www.vireleo.me](https://www.vireleo.me/)
+1. **[Appliory Case Study](https://www.vireleo.me/work/appliory)** ([Live Product](https://appliory.tech/)) — Browser-based document checker, PDF utility, and image processing SaaS.
+2. **[MailNexa AI Case Study](https://www.vireleo.me/work/mailnexa-ai)** ([Live Portal](https://email-intelligence-system-seven.vercel.app/select-portal)) — Intelligent email triage, thread summarization, and reply drafting engine.
+3. **[NEXOS — AI Employee OS Case Study](https://www.vireleo.me/work/ai-employee-os)** ([Live Demo](https://ai-employee-os-lhqy.vercel.app/)) — Multi-tenant autonomous operations workspace built with FastAPI & PostgreSQL RLS.
+4. **[IoT Weather & Hailstorm System Case Study](https://www.vireleo.me/work/iot-weather-system)** — Cross-platform Flutter mobile app paired with real-time MQTT hardware sensor alerts.
+5. **[Bluesheet — Lean Canvas Generator](https://lean-canvas-model.netlify.app/)** — Client-side startup canvas planner with instant PDF export.
+6. **[Portfolio & Selected Work](https://www.vireleo.me/work)** — Complete showcase across websites, SaaS, mobile apps, and chatbots.
+
+---
+
+## Engineering Guides & Cost Benchmarks
+
+- **[2026 MVP Development Cost Guide](https://www.vireleo.me/blog-cost-to-build-an-mvp)**
+- **[SaaS MVP Development Cost & Interactive Calculator](https://www.vireleo.me/blog-cost-to-build-saas-mvp)**
+- **[Production-Ready SaaS MVP Under $10,000](https://www.vireleo.me/blog-production-saas-mvp-under-10k)**
+- **[Mobile App, Flutter & React Native Cost + Maintenance Guide](https://www.vireleo.me/blog-mobile-app-development-cost-guide)**
+- **[Custom Website Development Cost Guide](https://www.vireleo.me/blog-website-development-cost-guide)**
+- **[Custom Code vs. WordPress Comparison](https://www.vireleo.me/blog-custom-code-vs-wordpress)**
+- **[WhatsApp & Instagram AI Chatbot Guide](https://www.vireleo.me/blog-whatsapp-instagram-ai-chatbot-guide)**
+- **[All Insights & Engineering Blog](https://www.vireleo.me/blog)**
+
+---
+
+## Studio, Governance & Contact
+
+- **Official Website:** [https://www.vireleo.me/](https://www.vireleo.me/)
+- **About & Founder:** [https://www.vireleo.me/about](https://www.vireleo.me/about)
+- **Engineering Capabilities:** [https://www.vireleo.me/capabilities](https://www.vireleo.me/capabilities)
+- **Project Discovery & Quote:** [https://www.vireleo.me/contact](https://www.vireleo.me/contact)
 - **Email:** [fitduo07@gmail.com](mailto:fitduo07@gmail.com)
 - **WhatsApp:** [+92 321 5772078](https://wa.me/923215772078)
-- **Founder & Lead Engineer:** Ammar Hassan Malik
 - **LinkedIn:** [https://www.linkedin.com/in/vireleo-806625322/](https://www.linkedin.com/in/vireleo-806625322/)
 - **Instagram:** [https://www.instagram.com/vireleo.me/](https://www.instagram.com/vireleo.me/)
+- **GitHub:** [https://github.com/AMMAr123980](https://github.com/AMMAr123980)
